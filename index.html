@@ -1,0 +1,1283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="img-src 'self' https://images.unsplash.com data: blob:;">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Plumb ER LLC — Licensed Plumbers in Forney, TX</title>
+<meta name="description" content="Licensed residential plumbing in Forney TX. Water heaters, repipes, slab leaks, drain cleaning & more. TSBPE M44950. Call (214) 538-8008.">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231a3c6e'/><text x='5' y='22' font-family='Arial Black' font-size='13' font-weight='900' fill='white'>P</text><text x='16' y='22' font-family='Arial Black' font-size='13' font-weight='900' fill='%23cc2229'>ER</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Source+Sans+3:ital,wght@0,300;0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{
+  --navy:#1a3c6e;--navy-d:#0f2444;--navy-m:#1e4a87;
+  --red:#cc2229;--red-d:#a81b21;
+  --sky:#eaf1fb;--sky2:#c8daf5;
+  --ink:#0d1117;--ink2:#374151;--ink3:#6b7280;
+  --border:#e5e7eb;--white:#fff;--off:#f8fafc;
+  --r:14px;--sh:0 4px 24px rgba(15,36,68,.10);--sh-lg:0 16px 56px rgba(15,36,68,.16);
+}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{font-family:'Source Sans 3',sans-serif;background:var(--white);color:var(--ink);overflow-x:hidden}
+a{text-decoration:none;color:inherit}
+.topbar{background:var(--navy-d);padding:.48rem 2rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.4rem}
+.tb-left{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap}
+.tb-item{font-size:.67rem;font-weight:500;color:rgba(255,255,255,.55);display:flex;align-items:center;gap:.32rem;cursor:pointer}
+.tb-item:hover{color:#fff}
+.tb-sep{color:rgba(255,255,255,.18);font-size:.6rem}
+.tb-em{font-size:.68rem;font-weight:700;color:#fff;background:var(--red);padding:.32rem .95rem;border-radius:5px;cursor:pointer;transition:background .2s}
+.tb-em:hover{background:var(--red-d)}
+.nav-outer{position:sticky;top:0;z-index:500;background:#fff;border-bottom:1px solid var(--border);box-shadow:0 2px 16px rgba(15,36,68,.07)}
+.nav-inner{max-width:1200px;margin:0 auto;padding:.8rem 2rem;display:flex;align-items:center;gap:1.25rem}
+.logo{display:flex;align-items:center;gap:.7rem;cursor:pointer;flex-shrink:0}
+.logo-mark{width:48px;height:48px;background:var(--navy);border-radius:10px;display:flex;align-items:center;justify-content:center;flex-shrink:0;box-shadow:0 4px 12px rgba(26,60,110,.28);position:relative;overflow:hidden}
+.logo-mark::after{content:'';position:absolute;inset:0;background:linear-gradient(135deg,rgba(255,255,255,.13),transparent 60%)}
+.logo-mark svg{width:26px;height:26px}
+.logo-name{font-family:'Oswald',sans-serif;font-weight:800;font-size:1.5rem;line-height:1;letter-spacing:.1em;color:var(--navy);text-transform:uppercase;display:flex;align-items:baseline}
+.logo-name .er{color:var(--red)}
+.logo-tag{font-size:.54rem;font-weight:600;letter-spacing:.13em;text-transform:uppercase;color:var(--ink3);margin-top:2px}
+.nav-links{display:flex;align-items:center;gap:.2rem;list-style:none;margin-left:auto}
+.nav-links>li{position:relative}
+.nav-links>li>a{font-size:.77rem;font-weight:600;color:var(--ink2);padding:.42rem .68rem;border-radius:7px;transition:all .2s;display:flex;align-items:center;gap:.22rem;white-space:nowrap;cursor:pointer}
+.nav-links>li>a:hover,.nav-links>li>a.active{color:var(--navy);background:var(--sky)}
+.nav-links>li>a.active{font-weight:700}
+.arrow{font-size:.58rem;transition:transform .22s;display:inline-block}
+.has-drop:hover .arrow{transform:rotate(180deg)}
+.dropdown{position:absolute;top:calc(100% + 7px);left:50%;min-width:230px;background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:var(--sh-lg);list-style:none;padding:.45rem;opacity:0;pointer-events:none;transform:translateX(-50%) translateY(-5px);transition:all .2s;z-index:99}
+.has-drop:hover .dropdown{opacity:1;pointer-events:auto;transform:translateX(-50%) translateY(0)}
+.dropdown li a{display:flex;align-items:center;gap:.55rem;padding:.58rem .9rem;font-size:.76rem;font-weight:500;color:var(--ink2);border-radius:8px;transition:all .14s;cursor:pointer}
+.dropdown li a:hover{background:var(--sky);color:var(--navy)}
+.d-ic{width:26px;height:26px;border-radius:6px;background:var(--sky);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.d-ic svg{width:13px;height:13px;stroke:var(--navy);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.dd-div{height:1px;background:var(--border);margin:.3rem 0}
+.nav-cta{font-family:'Oswald',sans-serif;font-weight:700;font-size:.8rem;color:#fff;background:var(--red);padding:.63rem 1.35rem;border-radius:9px;cursor:pointer;transition:all .2s;white-space:nowrap;margin-left:.4rem;flex-shrink:0;box-shadow:0 2px 8px rgba(204,34,41,.28)}
+.nav-cta:hover{background:var(--red-d);transform:translateY(-1px)}
+.burger{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:5px;border:none;background:none;border-radius:8px;margin-left:auto}
+.burger:hover{background:var(--sky)}
+.burger span{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px;transition:all .3s}
+.mob-ov{display:none;position:fixed;inset:0;background:rgba(0,0,0,.48);z-index:400;opacity:0;transition:opacity .25s}
+.mob-ov.open{display:block;opacity:1}
+.mob-panel{position:fixed;top:0;right:-100%;width:min(340px,90vw);height:100vh;background:#fff;z-index:401;transition:right .3s cubic-bezier(.4,0,.2,1);display:flex;flex-direction:column;box-shadow:-8px 0 40px rgba(0,0,0,.15);overflow-y:auto}
+.mob-panel.open{right:0}
+.mob-head{padding:1.1rem 1.4rem;border-bottom:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;flex-shrink:0}
+.mob-logo{font-family:'Oswald',sans-serif;font-weight:800;font-size:1.25rem;color:var(--navy)}
+.mob-logo .er{color:var(--red)}
+.mob-x{width:30px;height:30px;border:none;background:var(--off);border-radius:7px;cursor:pointer;font-size:1rem;color:var(--ink3)}
+.mob-nav{flex:1;padding:.75rem}
+.mob-nav a,.mob-nav .mob-link{display:block;padding:.7rem .95rem;font-size:.88rem;font-weight:600;color:var(--ink);border-radius:8px;transition:all .14s;cursor:pointer}
+.mob-nav a:hover,.mob-nav .mob-link:hover{background:var(--sky);color:var(--navy)}
+.mob-sec{font-size:.58rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--ink3);padding:.7rem .95rem .3rem}
+.mob-sub a{font-size:.8rem;font-weight:500;color:var(--ink2);padding-left:1.6rem}
+.mob-foot{padding:1.1rem 1.4rem;border-top:1px solid var(--border);display:flex;flex-direction:column;gap:.55rem;flex-shrink:0}
+.mob-call{font-family:'Oswald',sans-serif;font-weight:700;font-size:.88rem;color:#fff;background:var(--red);padding:.82rem 1.1rem;border-radius:9px;text-align:center;cursor:pointer;transition:background .2s}
+.mob-call:hover{background:var(--red-d)}
+.mob-email{font-size:.78rem;font-weight:600;color:var(--navy);border:1.5px solid var(--sky2);padding:.72rem 1.1rem;border-radius:9px;text-align:center;cursor:pointer;transition:all .2s}
+.mob-email:hover{background:var(--sky)}
+.trust-strip{background:var(--navy);padding:.9rem 2rem}
+.ts-inner{max-width:1200px;margin:0 auto;display:flex;justify-content:space-around;align-items:center;flex-wrap:wrap;gap:.65rem}
+.ts-item{display:flex;align-items:center;gap:.5rem;font-size:.72rem;font-weight:600;color:rgba(255,255,255,.75)}
+.ts-item strong{color:#fff}
+.ts-ic{width:28px;height:28px;background:rgba(255,255,255,.1);border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ts-ic svg{width:13px;height:13px;stroke:white;fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.page{display:none}
+.page.active{display:block}
+.page-hero{background:linear-gradient(110deg,var(--navy-d) 0%,var(--navy) 55%,var(--navy-m) 100%);padding:3.5rem 2rem 3rem;position:relative;overflow:hidden}
+.page-hero::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle at 65% 50%,rgba(255,255,255,.04),transparent 55%)}
+.page-hero-inner{max-width:1200px;margin:0 auto;position:relative;z-index:1}
+.breadcrumb{display:flex;align-items:center;gap:.38rem;font-size:.67rem;color:rgba(255,255,255,.38);margin-bottom:.9rem}
+.breadcrumb span{cursor:pointer;color:rgba(255,255,255,.42);transition:color .2s}
+.breadcrumb span:hover{color:#fff}
+.breadcrumb-sep{color:rgba(255,255,255,.22)}
+.page-hero h1{font-family:'Oswald',sans-serif;font-weight:800;font-size:clamp(1.85rem,4vw,3.1rem);color:#fff;line-height:1.12;letter-spacing:.03em;text-transform:uppercase;margin-bottom:.7rem}
+.page-hero p{font-size:.93rem;color:rgba(255,255,255,.6);max-width:600px;line-height:1.75}
+.home-hero{position:relative;min-height:92vh;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;object-position:center}
+.hero-bg-ov{position:absolute;inset:0;background:linear-gradient(110deg,rgba(9,20,40,.93) 0%,rgba(15,36,68,.82) 45%,rgba(26,60,110,.44) 100%)}
+.hero-content{position:relative;z-index:1;max-width:1200px;margin:0 auto;padding:8rem 2rem 5rem;display:grid;grid-template-columns:1.1fr .85fr;gap:4rem;align-items:center;width:100%}
+.hero-ey{display:inline-flex;align-items:center;gap:.48rem;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);border-radius:100px;padding:.36rem .9rem;font-size:.63rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.82);margin-bottom:1.4rem}
+.hero-pulse{width:7px;height:7px;border-radius:50%;background:#4ade80;animation:pulse 2s ease-in-out infinite;flex-shrink:0}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.38;transform:scale(.72)}}
+h1.hero-h1{font-family:'Oswald',sans-serif;font-weight:800;font-size:clamp(2.4rem,5vw,4.2rem);color:#fff;line-height:1.1;letter-spacing:.02em;text-transform:uppercase;margin-bottom:1.2rem}
+h1.hero-h1 em{font-style:italic;color:#93c5fd}
+.hero-desc{font-size:.95rem;line-height:1.82;color:rgba(255,255,255,.68);max-width:500px;margin-bottom:1.9rem}
+.hero-btns{display:flex;gap:.72rem;flex-wrap:wrap;margin-bottom:1.9rem}
+.hero-checks{display:flex;flex-direction:column;gap:.52rem}
+.hcheck{display:flex;align-items:center;gap:.52rem;font-size:.74rem;font-weight:600;color:rgba(255,255,255,.62)}
+.hcheck-ic{width:17px;height:17px;border-radius:50%;background:rgba(74,222,128,.18);border:1.5px solid rgba(74,222,128,.48);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hcheck-ic svg{width:9px;height:9px;stroke:#4ade80;fill:none;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+.qcard{background:#fff;border-radius:18px;padding:1.9rem;box-shadow:0 32px 80px rgba(0,0,0,.24)}
+.qc-top{margin-bottom:1.3rem;padding-bottom:.95rem;border-bottom:1px solid var(--border)}
+.qc-title{font-family:'Oswald',sans-serif;font-weight:800;font-size:1.18rem;color:var(--ink);margin-bottom:.18rem}
+.qc-sub{font-size:.7rem;color:var(--ink3)}
+.qc-ph{font-family:'Oswald',sans-serif;font-weight:800;font-size:1.85rem;color:var(--navy);line-height:1;letter-spacing:-.02em;margin-bottom:.18rem;cursor:pointer;transition:color .2s}
+.qc-ph:hover{color:var(--red)}
+.qc-ph-sub{font-size:.67rem;color:var(--ink3);margin-bottom:1.2rem}
+.qc-btn{display:flex;align-items:center;justify-content:center;gap:.45rem;width:100%;font-family:'Oswald',sans-serif;font-weight:700;font-size:.82rem;color:#fff;background:var(--red);border:none;padding:.88rem;border-radius:9px;cursor:pointer;transition:all .2s;margin-bottom:.58rem}
+.qc-btn:hover{background:var(--red-d);transform:translateY(-1px)}
+.qc-btn.sec{color:var(--navy);background:transparent;border:1.5px solid var(--border);font-family:'Source Sans 3',sans-serif;font-weight:600;font-size:.78rem;margin-bottom:1.2rem}
+.qc-btn.sec:hover{border-color:var(--navy);background:var(--sky)}
+.qc-div{display:flex;align-items:center;gap:.58rem;font-size:.63rem;color:var(--ink3);margin-bottom:.58rem}
+.qc-div::before,.qc-div::after{content:'';flex:1;height:1px;background:var(--border)}
+.qc-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.45rem;padding-top:.95rem;border-top:1px solid var(--border)}
+.qcs{text-align:center;padding:.55rem .2rem;background:var(--off);border-radius:8px}
+.qcs-n{font-family:'Oswald',sans-serif;font-weight:800;font-size:1.25rem;color:var(--navy);line-height:1;margin-bottom:.14rem}
+.qcs-l{font-size:.53rem;font-weight:600;letter-spacing:.07em;text-transform:uppercase;color:var(--ink3)}
+.container{max-width:1200px;margin:0 auto;padding:0 2rem}
+.sec{padding:5.5rem 2rem;max-width:1200px;margin:0 auto}
+.bg-off{background:var(--off)}
+.bg-dark{background:var(--navy-d)}
+.sec-tag{display:inline-flex;align-items:center;gap:.55rem;font-size:.6rem;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:.58rem}
+.sec-tag::before{content:'';display:block;width:1.7rem;height:2px;background:var(--red);border-radius:2px}
+.sec-title{font-family:'Oswald',sans-serif;font-weight:800;font-size:clamp(1.75rem,3vw,2.6rem);color:var(--ink);line-height:1.18;letter-spacing:.02em;text-transform:uppercase;margin-bottom:.72rem}
+.sec-title.lt{color:#fff}
+.sec-sub{font-size:.92rem;line-height:1.85;color:var(--ink2);max-width:560px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;font-family:'Oswald',sans-serif;font-weight:700;font-size:.82rem;letter-spacing:.02em;border-radius:9px;padding:.88rem 1.8rem;cursor:pointer;transition:all .22s;white-space:nowrap;border:none}
+.btn-red{color:#fff;background:var(--red);box-shadow:0 2px 8px rgba(204,34,41,.24)}
+.btn-red:hover{background:var(--red-d);transform:translateY(-2px);box-shadow:0 6px 20px rgba(204,34,41,.3)}
+.btn-navy{color:#fff;background:var(--navy)}
+.btn-navy:hover{background:var(--navy-d);transform:translateY(-2px)}
+.btn-outline{color:var(--navy);background:transparent;border:2px solid var(--navy)}
+.btn-outline:hover{background:var(--navy);color:#fff}
+.btn-ghost{color:#fff;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.3)}
+.btn-ghost:hover{background:rgba(255,255,255,.2);border-color:rgba(255,255,255,.55)}
+.stats-row{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.07)}
+.stat-item{text-align:center;padding:2.5rem 1rem;background:rgba(255,255,255,.03)}
+.stat-n{font-family:'Oswald',sans-serif;font-weight:700;font-size:2.75rem;color:#fff;line-height:1;letter-spacing:.04em;margin-bottom:.22rem}
+.stat-n sub{font-size:1.5rem;color:#93c5fd;font-weight:700}
+.stat-l{font-size:.63rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.38)}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.svc-card{border-radius:var(--r);overflow:hidden;border:1px solid var(--border);background:#fff;box-shadow:var(--sh);transition:transform .35s,box-shadow .35s;display:flex;flex-direction:column;cursor:pointer}
+.svc-card:hover{transform:translateY(-7px);box-shadow:var(--sh-lg)}
+.svc-img{position:relative;height:205px;overflow:hidden;background:var(--sky)}
+.svc-img img{width:100%;height:100%;object-fit:cover;transition:transform .55s cubic-bezier(.4,0,.2,1)}
+.svc-card:hover .svc-img img{transform:scale(1.08)}
+.svc-img-hov{position:absolute;inset:0;background:linear-gradient(to top,rgba(10,25,58,.84) 0%,rgba(10,25,58,.28) 45%,transparent 100%);opacity:0;transition:opacity .32s;display:flex;align-items:flex-end;padding:1.2rem}
+.svc-card:hover .svc-img-hov{opacity:1}
+.svc-hov-cta{font-size:.7rem;font-weight:700;color:#fff;background:var(--red);padding:.4rem .95rem;border-radius:100px}
+.svc-body{padding:1.45rem;flex:1;display:flex;flex-direction:column}
+.svc-icon{width:38px;height:38px;border-radius:9px;background:var(--sky);display:flex;align-items:center;justify-content:center;margin-bottom:.9rem;flex-shrink:0}
+.svc-icon svg{width:19px;height:19px;stroke:var(--navy);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc-title{font-family:'Oswald',sans-serif;font-weight:700;font-size:1rem;color:var(--ink);margin-bottom:.42rem}
+.svc-desc{font-size:.76rem;line-height:1.78;color:var(--ink2);flex:1}
+.svc-link{font-size:.7rem;font-weight:700;color:var(--red);margin-top:.8rem;display:flex;align-items:center;gap:.28rem;transition:gap .2s}
+.svc-card:hover .svc-link{gap:.5rem}
+.why-split{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+.why-img-col{position:relative}
+.why-img-frame{border-radius:18px;overflow:hidden;height:500px;box-shadow:var(--sh-lg)}
+.why-img-frame img{width:100%;height:100%;object-fit:cover}
+.why-dot{position:absolute;top:-1.1rem;left:-1.1rem;width:95px;height:95px;background-image:radial-gradient(circle,var(--sky2) 1.5px,transparent 1.5px);background-size:12px 12px;border-radius:6px;z-index:-1}
+.why-badge{position:absolute;bottom:-1.1rem;right:-1.1rem;background:var(--navy);border-radius:13px;padding:1.1rem 1.35rem;box-shadow:var(--sh-lg);min-width:148px}
+.why-badge-n{font-family:'Oswald',sans-serif;font-weight:800;font-size:2.2rem;color:#fff;line-height:1}
+.why-badge-n sub{font-size:1.1rem;color:#93c5fd}
+.why-badge-l{font-size:.6rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.44);margin-top:.2rem}
+.why-cards{display:flex;flex-direction:column;gap:.82rem;margin-top:1.65rem}
+.why-card{display:flex;gap:.95rem;padding:1.15rem;border:1.5px solid var(--border);border-radius:12px;transition:all .24s}
+.why-card:hover{border-color:var(--sky2);box-shadow:0 4px 16px rgba(26,60,110,.07);transform:translateX(3px)}
+.wc-icon{width:38px;height:38px;border-radius:8px;background:var(--sky);display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.wc-icon svg{width:18px;height:18px;stroke:var(--navy);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.wc-title{font-size:.83rem;font-weight:700;color:var(--ink);margin-bottom:.18rem}
+.wc-desc{font-size:.74rem;line-height:1.7;color:var(--ink2)}
+.rev-header{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:2.75rem;flex-wrap:wrap;gap:1rem}
+.rating-big{display:flex;align-items:center;gap:.95rem}
+.rating-score{font-family:'Oswald',sans-serif;font-weight:800;font-size:3.4rem;color:var(--ink);line-height:1}
+.rating-stars{font-size:1.05rem;color:#f59e0b;margin-bottom:.14rem}
+.rating-count{font-size:.7rem;color:var(--ink3)}
+.rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.rev-card{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.65rem;box-shadow:var(--sh);transition:box-shadow .22s,transform .22s}
+.rev-card:hover{box-shadow:var(--sh-lg);transform:translateY(-3px)}
+.rev-stars{font-size:.86rem;color:#f59e0b;margin-bottom:.7rem}
+.rev-src{font-size:.58rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-bottom:.7rem}
+.rev-text{font-size:.8rem;line-height:1.8;color:var(--ink2);font-style:italic;margin-bottom:1.2rem}
+.rev-author{display:flex;align-items:center;gap:.62rem}
+.rev-av{width:37px;height:37px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;font-family:'Oswald',sans-serif;font-weight:800;font-size:.77rem;color:#fff;flex-shrink:0}
+.rev-name{font-size:.77rem;font-weight:700;color:var(--ink)}
+.rev-loc{font-size:.64rem;color:var(--ink3);margin-top:.04rem}
+.form-card{background:#fff;border:1px solid var(--border);border-radius:18px;padding:2.4rem;box-shadow:var(--sh)}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:.78rem;margin-bottom:.78rem}
+.ff{display:flex;flex-direction:column;gap:.3rem}
+.ff.full{grid-column:1/3}
+.ff-label{font-size:.6rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3)}
+.ff input,.ff select,.ff textarea{font-family:'Source Sans 3',sans-serif;font-size:.85rem;color:var(--ink);border:1.5px solid var(--border);border-radius:8px;padding:.68rem .92rem;background:#fff;outline:none;width:100%;transition:border-color .2s,box-shadow .2s;-webkit-appearance:none}
+.ff textarea{resize:vertical;min-height:95px}
+.ff input:focus,.ff select:focus,.ff textarea:focus{border-color:var(--navy);box-shadow:0 0 0 3px rgba(26,60,110,.1)}
+.form-submit{width:100%;font-family:'Oswald',sans-serif;font-size:.88rem;font-weight:700;color:#fff;background:var(--red);border:none;cursor:pointer;padding:.98rem;border-radius:9px;transition:all .22s;letter-spacing:.02em}
+.form-submit:hover{background:var(--red-d);transform:translateY(-1px)}
+.form-note{font-size:.6rem;color:var(--ink3);text-align:center;margin-top:.52rem}
+.form-success{display:none;text-align:center;padding:2.4rem 1.4rem;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:12px;margin-top:.7rem}
+.fs-icon{font-size:2.8rem;margin-bottom:.65rem}
+.fs-title{font-family:'Oswald',sans-serif;font-weight:800;color:#15803d;font-size:1.05rem;margin-bottom:.3rem}
+.fs-sub{font-size:.75rem;color:#166534;line-height:1.6}
+.sp-wrap{max-width:1200px;margin:0 auto;padding:3.25rem 2rem 5rem;display:grid;grid-template-columns:1fr 370px;gap:3.25rem;align-items:start}
+.sp-main h2{font-family:'Oswald',sans-serif;font-weight:800;font-size:clamp(1.3rem,2.5vw,1.8rem);color:var(--ink);letter-spacing:.02em;text-transform:uppercase;margin:2.4rem 0 .82rem}
+.sp-main h2:first-child{margin-top:0}
+.sp-main p{font-size:.87rem;line-height:1.95;color:var(--ink2);margin-bottom:.95rem}
+.sp-main ul{list-style:none;display:flex;flex-direction:column;gap:.48rem;margin-bottom:1.2rem}
+.sp-main ul li{font-size:.84rem;color:var(--ink2);display:flex;align-items:flex-start;gap:.62rem;line-height:1.7}
+.sp-main ul li::before{content:'';width:15px;height:15px;min-width:15px;border-radius:50%;border:1.5px solid var(--red);background:rgba(204,34,41,.08) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 12'%3E%3Cpolyline points='2 6 5 9 10 3' fill='none' stroke='%23cc2229' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat center/9px;margin-top:.18rem}
+.sp-main blockquote{border-left:3px solid var(--red);padding:.95rem 1.2rem;margin:1.4rem 0;background:var(--sky);border-radius:0 10px 10px 0}
+.sp-main blockquote p{color:var(--ink2);font-style:italic;margin-bottom:.38rem;font-size:.83rem}
+.sp-main blockquote cite{font-size:.73rem;font-weight:700;color:var(--navy);font-style:normal}
+.sp-img{border-radius:var(--r);overflow:hidden;margin-bottom:1.9rem;box-shadow:var(--sh)}
+.sp-img img{width:100%;height:265px;object-fit:cover;display:block}
+.sp-sidebar{position:sticky;top:88px;display:flex;flex-direction:column;gap:1.15rem}
+.sb-box{background:#fff;border:1px solid var(--border);border-radius:var(--r);padding:1.65rem;box-shadow:var(--sh)}
+.sb-box.dark{background:var(--navy);border-color:var(--navy-d)}
+.sb-title{font-family:'Oswald',sans-serif;font-weight:800;font-size:.92rem;color:var(--ink);margin-bottom:.95rem}
+.sb-title.lt{color:#fff}
+.sb-phone{font-family:'Oswald',sans-serif;font-weight:800;font-size:1.6rem;color:var(--navy);cursor:pointer;display:block;margin-bottom:.18rem;transition:color .2s}
+.sb-phone:hover{color:var(--red)}
+.sb-phone-l{font-size:.6rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-bottom:1.2rem;display:block}
+.sb-badges{list-style:none;display:flex;flex-direction:column;gap:.5rem}
+.sb-badges li{font-size:.76rem;font-weight:600;color:var(--ink2);display:flex;align-items:center;gap:.52rem}
+.sb-badges li::before{content:'✓';color:var(--red);font-weight:800}
+.sb-links{list-style:none;display:flex;flex-direction:column;gap:.22rem}
+.sb-links li span{font-size:.76rem;font-weight:500;color:var(--ink2);padding:.48rem .58rem;border-radius:7px;display:flex;align-items:center;gap:.38rem;transition:all .14s;cursor:pointer}
+.sb-links li span:hover{background:var(--sky);color:var(--navy)}
+.sb-links li span::before{content:'›';color:var(--red);font-size:.95rem;font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.4rem;counter-reset:steps;margin-top:2.4rem}
+.step{position:relative;padding:1.9rem 1.4rem;background:#fff;border:1px solid var(--border);border-radius:var(--r);box-shadow:var(--sh)}
+.step::before{counter-increment:steps;content:counter(steps,"0");font-family:'Oswald',sans-serif;font-weight:800;font-size:3.2rem;color:var(--sky2);line-height:1;position:absolute;top:.9rem;right:1.1rem}
+.step-icon{width:42px;height:42px;background:var(--sky);border-radius:9px;display:flex;align-items:center;justify-content:center;margin-bottom:.95rem}
+.step-icon svg{width:20px;height:20px;stroke:var(--navy);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.step-title{font-family:'Oswald',sans-serif;font-weight:700;font-size:.92rem;color:var(--ink);margin-bottom:.38rem}
+.step-desc{font-size:.75rem;line-height:1.72;color:var(--ink2)}
+.faq-stack{margin-top:2.4rem}
+.faq-item{border-bottom:1px solid var(--border)}
+.faq-item:first-child{border-top:1px solid var(--border)}
+.faq-trigger{width:100%;background:none;border:none;cursor:pointer;padding:1.05rem 0;display:flex;justify-content:space-between;align-items:center;gap:.95rem;text-align:left}
+.faq-q{font-size:.86rem;font-weight:700;color:var(--ink);line-height:1.4}
+.faq-chev{width:21px;height:21px;border-radius:6px;background:var(--sky);display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .2s}
+.faq-chev svg{width:11px;height:11px;stroke:var(--navy);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;transition:transform .24s}
+.faq-item.open .faq-chev{background:var(--navy)}
+.faq-item.open .faq-chev svg{stroke:#fff;transform:rotate(180deg)}
+.faq-body{font-size:.81rem;line-height:1.85;color:var(--ink2);max-height:0;overflow:hidden;transition:max-height .34s ease,padding .28s}
+.faq-item.open .faq-body{max-height:280px;padding-bottom:.95rem}
+.hl-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.65rem}
+.hl-card{display:flex;gap:.82rem;padding:1.2rem;border:1.5px solid var(--border);border-radius:12px;align-items:flex-start}
+.hl-icon{width:38px;height:38px;background:var(--sky);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.hl-icon svg{width:17px;height:17px;stroke:var(--navy);fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+.hl-title{font-size:.83rem;font-weight:700;color:var(--ink);margin-bottom:.18rem}
+.hl-desc{font-size:.74rem;color:var(--ink2);line-height:1.68}
+.contact-split{display:grid;grid-template-columns:1fr 1fr;gap:4rem;align-items:start}
+.ci-card{background:var(--navy);border-radius:18px;padding:2.4rem;color:#fff}
+.ci-title{font-family:'Oswald',sans-serif;font-weight:800;font-size:1.3rem;color:#fff;margin-bottom:1.4rem}
+.ci-item{display:flex;gap:.95rem;margin-bottom:1.4rem;align-items:flex-start}
+.ci-ic{width:40px;height:40px;background:rgba(255,255,255,.1);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
+.ci-ic svg{width:17px;height:17px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ci-label{font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.38);margin-bottom:.18rem}
+.ci-val{font-size:.86rem;color:rgba(255,255,255,.82);line-height:1.6}
+.ci-val a{color:#fff}
+.hours-grid{display:grid;grid-template-columns:1fr 1fr;gap:.7rem;margin-top:1.2rem}
+.hours-item{background:rgba(255,255,255,.06);border-radius:9px;padding:.82rem .95rem}
+.hours-day{font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.38);margin-bottom:.18rem}
+.hours-time{font-size:.8rem;font-weight:600;color:#fff}
+.area-pills{display:flex;flex-wrap:wrap;gap:.45rem;margin-top:1.15rem}
+.area-pill{font-size:.68rem;font-weight:600;color:#fff;background:rgba(255,255,255,.1);padding:.28rem .72rem;border-radius:100px;border:1px solid rgba(255,255,255,.14)}
+.why-reasons{list-style:none;display:flex;flex-direction:column;gap:.55rem;margin-top:.95rem}
+.why-reasons li{font-size:.76rem;color:rgba(255,255,255,.62);display:flex;align-items:center;gap:.52rem}
+.why-reasons li::before{content:'→';color:#93c5fd;font-weight:700;flex-shrink:0}
+.about-hero-img{width:100%;height:400px;object-fit:cover;border-radius:18px;display:block;margin-bottom:3rem;box-shadow:var(--sh-lg)}
+.values-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.15rem;margin-top:1.9rem}
+.val-card{padding:1.45rem;border:1.5px solid var(--border);border-radius:14px;background:#fff;transition:all .24s;box-shadow:var(--sh)}
+.val-card:hover{border-color:var(--sky2);transform:translateY(-3px);box-shadow:var(--sh-lg)}
+.val-icon{width:40px;height:40px;border-radius:9px;background:var(--sky);display:flex;align-items:center;justify-content:center;margin-bottom:.95rem}
+.val-icon svg{width:19px;height:19px;stroke:var(--navy);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.val-title{font-size:.83rem;font-weight:700;color:var(--ink);margin-bottom:.28rem}
+.val-desc{font-size:.74rem;line-height:1.7;color:var(--ink2)}
+.staff-card{display:flex;gap:1.4rem;align-items:flex-start;padding:1.9rem;background:var(--sky);border:1px solid var(--sky2);border-radius:16px;margin-top:1.9rem}
+.staff-av{width:68px;height:68px;border-radius:50%;background:var(--navy);display:flex;align-items:center;justify-content:center;font-family:'Oswald',sans-serif;font-weight:800;font-size:1.4rem;color:#fff;flex-shrink:0}
+.staff-name{font-family:'Oswald',sans-serif;font-weight:800;font-size:1.05rem;color:var(--navy);margin-bottom:.12rem}
+.staff-role{font-size:.65rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--ink3);margin-bottom:.45rem}
+.staff-bio{font-size:.8rem;line-height:1.75;color:var(--ink2)}
+.cta-section{padding:5.5rem 2rem;text-align:center;position:relative;overflow:hidden;background:linear-gradient(135deg,var(--navy-d) 0%,var(--navy) 50%,var(--navy-m) 100%)}
+.cta-section::before{content:'';position:absolute;inset:0;background-image:radial-gradient(circle at 30% 50%,rgba(255,255,255,.04),transparent 55%)}
+.cta-inner{max-width:620px;margin:0 auto;position:relative;z-index:1}
+.cta-label{font-size:.6rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.38);margin-bottom:.95rem}
+.cta-title{font-family:'Oswald',sans-serif;font-weight:800;font-size:clamp(2rem,4.5vw,3.2rem);color:#fff;line-height:1.12;letter-spacing:.03em;text-transform:uppercase;margin-bottom:.95rem}
+.cta-title em{font-style:italic;color:#93c5fd}
+.cta-sub{font-size:.88rem;color:rgba(255,255,255,.52);margin-bottom:2.4rem;line-height:1.82;max-width:460px;margin-left:auto;margin-right:auto}
+.cta-btns{display:flex;gap:.82rem;justify-content:center;flex-wrap:wrap}
+footer{background:#070e1a;padding:3.8rem 2rem 1.6rem}
+.ft-top{max-width:1200px;margin:0 auto;display:grid;grid-template-columns:1.65fr 1fr 1fr 1.05fr;gap:2.8rem;margin-bottom:2.8rem}
+.ft-brand-name{font-family:'Oswald',sans-serif;font-weight:800;font-size:1.6rem;color:#fff;margin-bottom:.45rem;letter-spacing:-.02em}
+.ft-brand-name span{color:var(--red)}
+.ft-desc{font-size:.76rem;line-height:1.75;color:rgba(255,255,255,.3);max-width:238px;margin-bottom:1rem}
+.ft-lic{display:inline-flex;align-items:center;gap:.45rem;font-size:.63rem;font-weight:700;letter-spacing:.07em;color:rgba(255,255,255,.25);background:rgba(255,255,255,.04);border:1px solid rgba(255,255,255,.07);padding:.32rem .72rem;border-radius:6px}
+.ft-col-title{font-size:.6rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.26);margin-bottom:1rem}
+.ft-links{list-style:none;display:flex;flex-direction:column;gap:.42rem}
+.ft-links span{font-size:.76rem;color:rgba(255,255,255,.4);cursor:pointer;transition:color .2s}
+.ft-links span:hover{color:#fff}
+.ft-ci{margin-bottom:.8rem}
+.ft-ci-l{font-size:.58rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.24);margin-bottom:.18rem}
+.ft-ci-v{font-size:.78rem;color:rgba(255,255,255,.5)}
+.ft-ci-v a{color:rgba(255,255,255,.58);text-decoration:none}
+.ft-ci-v a:hover{color:#fff}
+.ft-bottom{max-width:1200px;margin:0 auto;padding-top:1.65rem;border-top:1px solid rgba(255,255,255,.06);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.7rem}
+.ft-bottom p{font-size:.63rem;color:rgba(255,255,255,.18);letter-spacing:.04em}
+.ft-bot-links{display:flex;gap:1.15rem}
+.ft-bot-links span{font-size:.63rem;color:rgba(255,255,255,.2);cursor:pointer}
+.float-call{position:fixed;bottom:1.65rem;right:1.65rem;z-index:300;display:flex;align-items:center;gap:.52rem;background:var(--red);color:#fff;padding:.82rem 1.5rem;border-radius:100px;cursor:pointer;font-family:'Oswald',sans-serif;font-size:.8rem;font-weight:700;box-shadow:0 8px 28px rgba(204,34,41,.44);transition:all .22s}
+.float-call:hover{background:var(--red-d);transform:translateY(-3px)}
+.fp{width:8px;height:8px;border-radius:50%;background:#4ade80;animation:pulse 2s ease-in-out infinite;flex-shrink:0}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .62s ease,transform .62s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.d1{transition-delay:.07s}.d2{transition-delay:.14s}.d3{transition-delay:.21s}
+.d4{transition-delay:.28s}.d5{transition-delay:.35s}
+@media(max-width:1024px){.sp-wrap{grid-template-columns:1fr;padding:2.5rem 1.5rem 4rem}.sp-sidebar{position:static}.ft-top{grid-template-columns:1fr 1fr}.svc-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:900px){
+  .trust-strip{display:none}
+  .topbar{padding:.38rem 1rem;justify-content:center}.tb-left{display:none}
+  .nav-inner{padding:.72rem 1.2rem}.nav-links,.nav-cta{display:none}.burger{display:flex}
+  .hero-content{grid-template-columns:1fr;padding:5.2rem 1.2rem 3rem}.qcard{display:none}.home-hero{min-height:auto}
+  .why-split,.contact-split{grid-template-columns:1fr}
+  .rev-grid{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}
+  .stats-row{grid-template-columns:1fr 1fr}.hl-grid,.values-grid{grid-template-columns:1fr}
+  .sec,.cta-section{padding:4rem 1.2rem}.page-hero{padding:2.8rem 1.2rem 2.4rem}.about-hero-img{height:230px}
+}
+@media(max-width:600px){
+  .svc-grid,.ft-top{grid-template-columns:1fr}.form-grid{grid-template-columns:1fr}.ff.full{grid-column:1}
+  .steps{grid-template-columns:1fr}.cta-btns,.hero-btns{flex-direction:column;align-items:center}
+  .ft-bottom{flex-direction:column;text-align:center}.hours-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<!-- TOPBAR -->
+<div class="topbar">
+  <div class="tb-left">
+    <span class="tb-item" onclick="call()">📞 (214) 538-8008</span>
+    <span class="tb-sep">|</span>
+    <span class="tb-item">✉ office@plumb-er.com</span>
+    <span class="tb-sep">|</span>
+    <span class="tb-item">📍 Forney, TX — Dallas, Collin, Hunt &amp; Rockwall Counties</span>
+  </div>
+  <span class="tb-em" onclick="call()">⚡ Emergency: Call Now</span>
+</div>
+<!-- NAV -->
+<div class="nav-outer">
+  <div class="nav-inner">
+    <div class="logo" onclick="nav('home')">
+      <div class="logo-mark">
+        <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M26 6c-3.3 0-6 2.7-6 6 0 .9.2 1.8.6 2.5L11 24.1a2.5 2.5 0 0 0 0 3.6l1.8 1.8a2.5 2.5 0 0 0 3.5 0L25.9 19c.7.4 1.6.6 2.5.6 3.3 0 6-2.7 6-6s-2.7-6-6-6z" fill="white" opacity=".9"/>
+          <rect x="7" y="27" width="8" height="3.5" rx="1.75" fill="#e53e3e"/>
+          <circle cx="26" cy="12" r="2.5" fill="#93c5fd"/>
+        </svg>
+      </div>
+      <div>
+        <div class="logo-name">Plumb<span class="er">ER</span></div>
+        <div class="logo-tag">Licensed · Forney, TX · TSBPE M44950</div>
+      </div>
+    </div>
+    <ul class="nav-links">
+      <li><a id="nav-home" class="active" onclick="nav('home')">Home</a></li>
+      <li class="has-drop">
+        <a>Services <span class="arrow">▾</span></a>
+        <ul class="dropdown">
+          <li><a onclick="nav('water-heater')"><span class="d-ic"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0 0 20"/><polyline points="12 6 12 12 16 14"/></svg></span>Water Heater Replacement</a></li>
+          <li><a onclick="nav('drain-cleaning')"><span class="d-ic"><svg viewBox="0 0 24 24"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg></span>Drain Cleaning</a></li>
+          <li><a onclick="nav('fresh-water')"><span class="d-ic"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></span>Fresh Water Repipes</a></li>
+          <li><a onclick="nav('sewer-camera')"><span class="d-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M20 12c-2.667 4-5.333 6-8 6s-5.333-2-8-6c2.667-4 5.333-6 8-6s5.333 2 8 6z"/></svg></span>Sewer Camera</a></li>
+          <li><a onclick="nav('sewer-repipes')"><span class="d-ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>Sewer Repipes</a></li>
+          <li><a onclick="nav('slab-leaks')"><span class="d-ic"><svg viewBox="0 0 24 24"><path d="M12 22s-8-5.333-8-12a8 8 0 0 1 16 0c0 6.667-8 12-8 12z"/><circle cx="12" cy="10" r="3"/></svg></span>Slab Leaks</a></li>
+          <li><a onclick="nav('standard-repairs')"><span class="d-ic"><svg viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></span>Standard Plumbing Repairs</a></li>
+        </ul>
+      </li>
+      <li class="has-drop">
+        <a>About <span class="arrow">▾</span></a>
+        <ul class="dropdown">
+          <li><a onclick="nav('about')">About Plumb ER</a></li>
+          <div class="dd-div"></div>
+          <li><a onclick="nav('garland')">Service Area — Garland TX</a></li>
+          <li><a onclick="nav('plano')">Service Area — Plano TX</a></li>
+          <li><a onclick="nav('richardson')">Service Area — Richardson TX</a></li>
+        </ul>
+      </li>
+      <li><a onclick="nav('contact')">Contact</a></li>
+    </ul>
+    <span class="nav-cta" onclick="nav('contact')">Get a Quote</span>
+    <button class="burger" id="burger"><span></span><span></span><span></span></button>
+  </div>
+</div>
+<!-- MOBILE PANEL -->
+<div class="mob-ov" id="mobOv"></div>
+<div class="mob-panel" id="mobPanel">
+  <div class="mob-head">
+    <div class="mob-logo">Plumb<span class="er">ER</span></div>
+    <button class="mob-x" id="mobX">&#x2715;</button>
+  </div>
+  <div class="mob-nav">
+    <span class="mob-link" onclick="nav('home')">Home</span>
+    <div class="mob-sec">Services</div>
+    <div class="mob-sub">
+      <a onclick="nav('water-heater')">Water Heater Replacement</a>
+      <a onclick="nav('drain-cleaning')">Drain Cleaning</a>
+      <a onclick="nav('fresh-water')">Fresh Water Repipes</a>
+      <a onclick="nav('sewer-camera')">Sewer Camera</a>
+      <a onclick="nav('sewer-repipes')">Sewer Repipes</a>
+      <a onclick="nav('slab-leaks')">Slab Leaks</a>
+      <a onclick="nav('standard-repairs')">Standard Plumbing Repairs</a>
+    </div>
+    <div class="mob-sec">Company</div>
+    <span class="mob-link" onclick="nav('about')">About Us</span>
+    <div class="mob-sub">
+      <a onclick="nav('garland')">Garland, TX</a>
+      <a onclick="nav('plano')">Plano, TX</a>
+      <a onclick="nav('richardson')">Richardson, TX</a>
+    </div>
+    <span class="mob-link" onclick="nav('contact')">Contact</span>
+  </div>
+  <div class="mob-foot">
+    <span class="mob-call" onclick="call()">&#128222; Call (214) 538-8008</span>
+    <span class="mob-email" onclick="email()">&#9993; office@plumb-er.com</span>
+  </div>
+</div>
+<!-- TRUST STRIP -->
+<div class="trust-strip">
+  <div class="ts-inner">
+    <div class="ts-item"><div class="ts-ic"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div>License <strong>M44950</strong> TSBPE</div></div>
+    <div class="ts-item"><div class="ts-ic"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div><strong>1-Year</strong> Labor Warranty</div></div>
+    <div class="ts-item"><div class="ts-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><strong>Same-Week</strong> Scheduling</div></div>
+    <div class="ts-item"><div class="ts-ic"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div><strong>Family Owned</strong> Forney TX</div></div>
+    <div class="ts-item"><div class="ts-ic"><svg viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div><strong>4.9-Star</strong> Google Rating</div></div>
+  </div>
+</div>
+<!-- SIDEBAR TEMPLATE -->
+<template id="sidebarTpl">
+  <div class="sp-sidebar">
+    <div class="sb-box">
+      <div class="sb-title">&#128222; Get a Fast Quote</div>
+      <span class="sb-phone" onclick="call()">(214) 538-8008</span>
+      <span class="sb-phone-l">Mon&#x2013;Sat 8AM&#x2013;5PM &#xB7; Emergency 24/7</span>
+      <span class="btn btn-red" onclick="call()" style="width:100%;justify-content:center;margin-bottom:.58rem;display:flex">Call Now</span>
+      <span class="btn btn-outline" onclick="nav('contact')" style="width:100%;justify-content:center;display:flex">Request Quote Online</span>
+    </div>
+    <div class="sb-box">
+      <div class="sb-title">&#x2705; Why Choose Plumb ER</div>
+      <ul class="sb-badges">
+        <li>State Licensed &#x2014; TSBPE M44950</li><li>Fully Insured</li><li>1-Year Labor Warranty</li>
+        <li>Same-Day / Same-Week Service</li><li>Upfront, Honest Pricing</li>
+        <li>Uniformed, Licensed Techs</li><li>Family-Owned &amp; Operated</li>
+        <li>Owner Jake on Every Job</li><li>4.9-Star Google Rating</li>
+      </ul>
+    </div>
+    <div class="sb-box dark">
+      <div class="sb-title lt">&#x1F6A8; Emergency Plumbing?</div>
+      <p style="font-size:.76rem;color:rgba(255,255,255,.52);line-height:1.7;margin-bottom:1rem">Burst pipes, slab leaks, or sewer backups? A licensed plumber responds within minutes.</p>
+      <span class="btn btn-red" onclick="call()" style="width:100%;justify-content:center;display:flex">&#128222; (214) 538-8008</span>
+    </div>
+    <div class="sb-box">
+      <div class="sb-title">All Services</div>
+      <ul class="sb-links">
+        <li><span onclick="nav('water-heater')">Water Heater Replacement</span></li>
+        <li><span onclick="nav('drain-cleaning')">Drain Cleaning</span></li>
+        <li><span onclick="nav('fresh-water')">Fresh Water Repipes</span></li>
+        <li><span onclick="nav('sewer-camera')">Sewer Camera</span></li>
+        <li><span onclick="nav('sewer-repipes')">Sewer Repipes</span></li>
+        <li><span onclick="nav('slab-leaks')">Slab Leaks</span></li>
+        <li><span onclick="nav('standard-repairs')">Standard Repairs</span></li>
+      </ul>
+    </div>
+  </div>
+</template>
+<div class="page active" id="page-home">
+<section class="home-hero">
+  <div class="hero-bg">
+    <img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&w=1600&q=80?w=1600&q=80" alt="Licensed plumber Forney Texas" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'">
+    <div class="hero-bg-ov"></div>
+  </div>
+  <div class="hero-content">
+    <div>
+      <div class="hero-ey"><span class="hero-pulse"></span>24/7 Emergency Service Available</div>
+      <h1 class="hero-h1">General Plumbing Repairs, <em>Repipes</em> &amp; More</h1>
+      <p class="hero-desc">We pride ourselves on professionalism and quality. Our uniformed, licensed technicians are ready to handle any job, big or small, with efficiency and expertise.</p>
+      <div class="hero-btns">
+        <span class="btn btn-red" onclick="nav('contact')">Get a Quote</span>
+        <span class="btn btn-ghost" onclick="nav('about')">Learn More</span>
+      </div>
+      <div class="hero-checks">
+        <div class="hcheck"><div class="hcheck-ic"><svg viewBox="0 0 24 24" width="9" height="9"><polyline points="20 6 9 17 4 12" stroke="#4ade80" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>License #M44950 — TSBPE Certified</div>
+        <div class="hcheck"><div class="hcheck-ic"><svg viewBox="0 0 24 24" width="9" height="9"><polyline points="20 6 9 17 4 12" stroke="#4ade80" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>Fully Licensed &amp; Insured</div>
+        <div class="hcheck"><div class="hcheck-ic"><svg viewBox="0 0 24 24" width="9" height="9"><polyline points="20 6 9 17 4 12" stroke="#4ade80" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>1-Year Labor Warranty on Every Job</div>
+        <div class="hcheck"><div class="hcheck-ic"><svg viewBox="0 0 24 24" width="9" height="9"><polyline points="20 6 9 17 4 12" stroke="#4ade80" stroke-width="3" fill="none" stroke-linecap="round"/></svg></div>4.9-Star Rated — 141 Google Reviews</div>
+      </div>
+    </div>
+    <div class="qcard">
+      <div class="qc-top"><div class="qc-title">Get a Free Quote</div><div class="qc-sub">We respond within one business day</div></div>
+      <div class="qc-ph" onclick="call()">(214) 538-8008</div>
+      <div class="qc-ph-sub">Available Mon–Sat 8AM–5PM · Emergency 24/7</div>
+      <span class="qc-btn" onclick="call()">📞 Call Now — We Answer Fast</span>
+      <div class="qc-div">or send a message</div>
+      <span class="qc-btn sec" onclick="email()">✉ office@plumb-er.com</span>
+      <div class="qc-stats">
+        <div class="qcs"><div class="qcs-n">15+</div><div class="qcs-l">Yrs Exp</div></div>
+        <div class="qcs"><div class="qcs-n">5</div><div class="qcs-l">Counties</div></div>
+        <div class="qcs"><div class="qcs-n">4.9★</div><div class="qcs-l">Google</div></div>
+        <div class="qcs"><div class="qcs-n">1yr</div><div class="qcs-l">Warranty</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="bg-dark"><div class="stats-row">
+  <div class="stat-item"><div class="stat-n">15<sub>+</sub></div><div class="stat-l">Years Experience</div></div>
+  <div class="stat-item"><div class="stat-n">5</div><div class="stat-l">Counties Served</div></div>
+  <div class="stat-item"><div class="stat-n">4.9<sub>★</sub></div><div class="stat-l">Google Rating</div></div>
+  <div class="stat-item"><div class="stat-n">1<sub>yr</sub></div><div class="stat-l">Labor Warranty</div></div>
+</div></div>
+<div class="bg-off"><div class="sec">
+  <div class="sec-tag">Our Services</div>
+  <h2 class="sec-title">Our Residential Plumbing Services</h2>
+  <p class="sec-sub" style="margin-bottom:2.8rem">As a family-owned company with long-term relationships, we offer superior quality and service at a more competitive price than larger corporations.</p>
+  <div class="svc-grid">
+    <div class="svc-card" onclick="nav('standard-repairs')">
+      <div class="svc-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1621905251918-e9cc4e35ac77?ixlib=rb-4.0.3&w=900&q=80?w=600&q=75" alt="Plumbing repairs" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"><div class="svc-img-hov"><span class="svc-hov-cta">Learn More →</span></div></div>
+      <div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+      <div class="svc-title">Home Plumbing Repairs</div><p class="svc-desc">We're ready to tackle your plumbing issues promptly and will quickly get your home back to normal.</p><span class="svc-link">Learn more →</span></div>
+    </div>
+    <div class="svc-card" onclick="nav('fresh-water')">
+      <div class="svc-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&w=900&q=80?w=600&q=75" alt="Repipes" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"><div class="svc-img-hov"><span class="svc-hov-cta">Learn More →</span></div></div>
+      <div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+      <div class="svc-title">Fresh Water / Sewer Repipes</div><p class="svc-desc">Every job is unique. We provide tailored solutions that meet Texas state codes and your specific needs.</p><span class="svc-link">Learn more →</span></div>
+    </div>
+    <div class="svc-card" onclick="nav('water-heater')">
+      <div class="svc-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?ixlib=rb-4.0.3&w=900&q=80?w=600&q=75" alt="Water heater" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"><div class="svc-img-hov"><span class="svc-hov-cta">Learn More →</span></div></div>
+      <div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M12 2a10 10 0 0 0 0 20"/><polyline points="12 6 12 12 16 14"/></svg></div>
+      <div class="svc-title">Water Heater Replacements</div><p class="svc-desc">Our smaller-company structure allows us to offer lower prices without compromising quality or licensed expertise.</p><span class="svc-link">Learn more →</span></div>
+    </div>
+    <div class="svc-card" onclick="nav('sewer-camera')">
+      <div class="svc-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?ixlib=rb-4.0.3&w=900&q=80?w=600&q=75" alt="Sewer camera" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"><div class="svc-img-hov"><span class="svc-hov-cta">Learn More →</span></div></div>
+      <div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M20 12c-2.667 4-5.333 6-8 6s-5.333-2-8-6c2.667-4 5.333-6 8-6s5.333 2 8 6z"/></svg></div>
+      <div class="svc-title">Sewer Camera Inspections</div><p class="svc-desc">From leak detection to full sewer re-piping projects, we handle it all. No need to call multiple contractors.</p><span class="svc-link">Learn more →</span></div>
+    </div>
+    <div class="svc-card" onclick="nav('drain-cleaning')">
+      <div class="svc-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1621905251918-e9cc4e35ac77?ixlib=rb-4.0.3&w=900&q=80?w=600&q=75" alt="Drain cleaning" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"><div class="svc-img-hov"><span class="svc-hov-cta">Learn More →</span></div></div>
+      <div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/></svg></div>
+      <div class="svc-title">Drain Cleaning</div><p class="svc-desc">Professional drain cleaning using video inspection and water jetting for stubborn clogs and backups.</p><span class="svc-link">Learn more →</span></div>
+    </div>
+    <div class="svc-card" onclick="nav('slab-leaks')">
+      <div class="svc-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?ixlib=rb-4.0.3&w=900&q=80?w=600&q=75" alt="Slab leaks" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"><div class="svc-img-hov"><span class="svc-hov-cta">Learn More →</span></div></div>
+      <div class="svc-body"><div class="svc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M12 22s-8-5.333-8-12a8 8 0 0 1 16 0c0 6.667-8 12-8 12z"/><circle cx="12" cy="10" r="3"/></svg></div>
+      <div class="svc-title">Slab Leak Detection &amp; Repair</div><p class="svc-desc">Expert diagnostics with modern tools to pinpoint and fix slab leaks with lasting solutions and a 1-year warranty.</p><span class="svc-link">Learn more →</span></div>
+    </div>
+  </div>
+</div></div>
+<div style="background:var(--navy);padding:2.1rem 2rem;text-align:center">
+  <p style="font-size:.66rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.4);margin-bottom:.38rem">Call For A Price Quote — 24/7 Emergency Services Available</p>
+  <span onclick="call()" style="font-family:'Oswald',sans-serif;font-weight:800;font-size:2.65rem;color:#fff;letter-spacing:-.03em;cursor:pointer">(214) 538-8008</span>
+</div>
+<div class="sec"><div class="why-split">
+  <div class="why-img-col reveal">
+    <div class="why-dot"></div>
+    <div class="why-img-frame"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&w=1200&q=80?w=800&q=80" alt="Licensed Plumb ER technician" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+    <div class="why-badge"><div class="why-badge-n">15<sub>+</sub></div><div class="why-badge-l">Years Experience</div></div>
+  </div>
+  <div class="reveal">
+    <div class="sec-tag">Why Choose Us</div>
+    <h2 class="sec-title">We Provide Complete Residential Plumbing Solutions</h2>
+    <p class="sec-sub">Our licensed professionals are equipped to handle any challenge. Being a smaller company with long-term relationships allows us to offer competitive pricing compared to larger corporations.</p>
+    <div class="why-cards">
+      <div class="why-card"><div class="wc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="wc-title">Licensed Technicians</div><div class="wc-desc">Our techs are uniformed and licensed with the TSBPE, ensuring top-quality, professional work on every job.</div></div></div>
+      <div class="why-card"><div class="wc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><div><div class="wc-title">Top Rated — 4.9 Stars / 141 Reviews</div><div class="wc-desc">Our long-term client relationships speak to our quality and dependability across North Texas.</div></div></div>
+      <div class="why-card"><div class="wc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="wc-title">1-Year Labor Warranty</div><div class="wc-desc">Every service call is backed by a one-year labor warranty giving you complete peace of mind.</div></div></div>
+      <div class="why-card"><div class="wc-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div><div class="wc-title">Owner Jake on Every Project</div><div class="wc-desc">Jake's 17 years of hands-on experience guides every job. You speak to the owner, not a call center.</div></div></div>
+    </div>
+  </div>
+</div></div>
+<div class="bg-off"><div class="sec">
+  <div class="rev-header">
+    <div><div class="sec-tag">People Trust Us</div><h2 class="sec-title">Our Secret To Success</h2><p class="sec-sub">Being a smaller company with long-term relationships allows us to offer competitive pricing while delivering superior service.</p></div>
+    <div class="rating-big"><div class="rating-score">4.9</div><div><div class="rating-stars">★★★★★</div><div class="rating-count">141 Verified Google Reviews</div></div></div>
+  </div>
+  <div class="rev-grid">
+    <div class="rev-card reveal"><div class="rev-stars">★★★★★</div><div class="rev-src">Google Review</div><p class="rev-text">"Jake was very professional and knowledgeable. He arrived on time and quickly fixed my clogged kitchen drain. Will definitely use Plumb ER again for any future plumbing needs."</p><div class="rev-author"><div class="rev-av">JM</div><div><div class="rev-name">Jason M.</div><div class="rev-loc">Forney, TX</div></div></div></div>
+    <div class="rev-card reveal d1"><div class="rev-stars">★★★★★</div><div class="rev-src">Google Review</div><p class="rev-text">"Plumb ER stepped in on a weekend slab leak, diagnosed the issue on-site, and restored service the same day. Their technicians kept us informed at every step — genuinely five-star service."</p><div class="rev-author"><div class="rev-av">MC</div><div><div class="rev-name">Mel Carver</div><div class="rev-loc">North Texas</div></div></div></div>
+    <div class="rev-card reveal d2"><div class="rev-stars">★★★★★</div><div class="rev-src">Google Review</div><p class="rev-text">"Jake came out first thing Monday morning. I gave him a quick overview of the issues, he went about his business, and a short time later all is resolved. Much appreciated — definitely five stars worthy."</p><div class="rev-author"><div class="rev-av">TR</div><div><div class="rev-name">Tom R.</div><div class="rev-loc">Rockwall, TX</div></div></div></div>
+  </div>
+  <div style="text-align:center;margin-top:2rem"><a href="https://www.google.com/maps/place/Plumb+ER+LLC" target="_blank" class="btn btn-outline">Read All 141 Reviews on Google →</a></div>
+</div></div>
+<div class="sec">
+  <div class="why-split" style="gap:4rem">
+    <div class="reveal">
+      <div class="sec-tag">Free Estimate</div>
+      <h2 class="sec-title">Request A Quote</h2>
+      <p class="sec-sub" style="margin-bottom:1.9rem">Complete the form and our team will respond within one business day. For immediate help, call us directly.</p>
+      <div style="display:flex;flex-direction:column;gap:1.15rem">
+        <div style="display:flex;gap:.95rem;align-items:flex-start"><div style="width:42px;height:42px;border-radius:9px;background:var(--sky);display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.94-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><div style="font-size:.83rem;font-weight:700;color:var(--ink);margin-bottom:.18rem">Call Our Office</div><div style="font-size:.76rem;color:var(--ink2);margin-bottom:.22rem">Speak directly with a licensed plumber for fast answers.</div><span onclick="call()" style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.05rem;color:var(--navy);cursor:pointer">(214) 538-8008</span></div></div>
+        <div style="display:flex;gap:.95rem;align-items:flex-start"><div style="width:42px;height:42px;border-radius:9px;background:var(--sky);display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div><div><div style="font-size:.83rem;font-weight:700;color:var(--ink);margin-bottom:.18rem">Email Project Details</div><div style="font-size:.76rem;color:var(--ink2);margin-bottom:.22rem">Send photos or insurance info for a same-day response.</div><span onclick="email()" style="font-size:.82rem;font-weight:600;color:var(--navy);cursor:pointer">office@plumb-er.com</span></div></div>
+        <div style="display:flex;gap:.95rem;align-items:flex-start"><div style="width:42px;height:42px;border-radius:9px;background:var(--sky);display:flex;align-items:center;justify-content:center;flex-shrink:0"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div style="font-size:.83rem;font-weight:700;color:var(--ink);margin-bottom:.18rem">Service Area Headquarters</div><div style="font-size:.76rem;color:var(--ink2)">9346 Homestead Ln, Forney TX 75126<br>Serving Dallas, Collin, Hunt, Kaufman &amp; Rockwall Counties</div></div></div>
+      </div>
+    </div>
+    <div class="form-card reveal">
+      <form id="homeForm" onsubmit="submitForm(event,'homeSuccess')">
+        <div class="form-grid">
+          <div class="ff"><label class="ff-label">Full Name</label><input type="text" placeholder="Your full name" required></div>
+          <div class="ff"><label class="ff-label">Phone Number</label><input type="tel" placeholder="(214) 000-0000" required></div>
+          <div class="ff"><label class="ff-label">Email Address</label><input type="email" placeholder="you@email.com"></div>
+          <div class="ff"><label class="ff-label">City / ZIP</label><input type="text" placeholder="Forney, TX 75126"></div>
+          <div class="ff full"><label class="ff-label">Select Work Type</label>
+            <select required><option value="">Select an option...</option><option>Water Heater Replacement</option><option>Fresh Water Repipe</option><option>Sewer Repipe</option><option>Residential Service Repair</option><option>Slab Leak Detection</option><option>Drain Cleaning</option><option>Sewer Camera Inspection</option><option>Other / Not Sure</option></select>
+          </div>
+          <div class="ff full"><label class="ff-label">How Can We Help?</label><textarea placeholder="Briefly describe your issue..." style="min-height:88px"></textarea></div>
+        </div>
+        <button type="submit" class="form-submit">Get Estimate Quote →</button>
+        <div class="form-note">🔒 We never share your info. No spam, ever.</div>
+      </form>
+      <div class="form-success" id="homeSuccess"><div class="fs-icon">✅</div><div class="fs-title">Quote Request Sent!</div><div class="fs-sub">We'll call or email you within one business day. Thank you for choosing Plumb ER!</div></div>
+    </div>
+  </div>
+</div>
+<div class="cta-section"><div class="cta-inner">
+  <div class="cta-label">Ready to Get Started?</div>
+  <h2 class="cta-title">A Plumber <em>You Can Rely On</em></h2>
+  <p class="cta-sub">Licensed, insured, 4.9-star rated — serving Forney and all of North Texas. Backed by a 1-year labor warranty on every job.</p>
+  <div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div>
+</div>
+<div class="page" id="page-water-heater">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span>Water Heater Replacement</span></div>
+<h1>Water Heater Replacement</h1><p>Is your water heater leaking, making strange noises, or leaving you with cold showers? Don't wait — call Plumb ER at (214) 538-8008 for fast, affordable replacement in Kaufman, Dallas, Collin, Hunt, and Rockwall counties.</p></div></div>
+<div class="sp-wrap" id="water-heater-wrap"><div class="sp-main">
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1585771724684-38269d6639fd?ixlib=rb-4.0.3&w=900&q=80?w=900&q=80" alt="Water Heater Replacement Forney TX" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+<h2>Water Heater Replacement in Forney, TX &amp; Surrounding Areas</h2>
+<p>Is your water heater leaking, making strange noises, or leaving you with cold showers? Don't wait another day! Call Plumb ER at <strong>(214) 538-8008</strong> for fast, affordable water heater replacement in Kaufman, Dallas, Collin, Hunt, and Rockwall counties. We offer emergency plumbing services and back our work with a one-year labor warranty. Get your hot water back — schedule your service today!</p>
+<blockquote><p>"During a home improvement project involving installing new floors, we came across some unforeseen issues with our toilet removal. Jake came out first thing Monday morning. I gave him a quick overview of the issues, he went about his business, and a short time later all is resolved. Much appreciated and definitely five stars worthy."</p><cite>— Mel Carver</cite></blockquote>
+<h2>Why Choose Plumb ER for Your Water Heater Replacement?</h2>
+<p>When your water heater fails, it's more than an inconvenience — it disrupts your entire home routine. At Plumb ER, we make the process easy, stress-free, and reliable.</p>
+<div class="hl-grid"><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><div class="hl-title">Quick Response</div><div class="hl-desc">Same-day and emergency service available.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><div class="hl-title">Upfront Pricing</div><div class="hl-desc">No hidden fees or surprise charges.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="hl-title">Expert Installation</div><div class="hl-desc">Licensed, insured, and highly experienced plumbers.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="hl-title">One-Year Labor Warranty</div><div class="hl-desc">Peace of mind on every job.</div></div></div></div>
+<p>Most water heaters last 7–10 years. We offer complete repair and replacement services for water heaters of all makes and models. If your heater is making rumbling or knocking noises, contact us. We'll diagnose and fix the problem or replace your heater with a high-quality Rheem model. Our plumbers fix leaky supply lines, stuck temperature gauges, faulty pressure control valves, and a wide range of other issues.</p>
+<p>All our water heaters come with a one-year warranty on labor and a six-year warranty on the parts and tank. You can also extend that warranty to 8–10 years for a small fee.</p>
+<h2>Frequently Asked Questions</h2>
+<div class="faq-stack"><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How long does a water heater replacement take?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Most replacements are completed in just a few hours. We'll have your hot water restored the same day.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Do you offer same-day water heater service?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Yes. We offer same-day and emergency scheduling for water heater issues across Forney, Dallas, Collin, Hunt, Kaufman, and Rockwall counties.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">What brands do you install?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">We primarily install Rheem water heaters, known for their reliability and backed by strong manufacturer warranties. We service most major brands.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">What warranty comes with the water heater?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">All our water heaters come with a one-year warranty on labor and a six-year warranty on the parts and tank. You can extend that warranty to 8–10 years for a small fee.</div></div></div>
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1504309092620-4d0ec726efa4?ixlib=rb-4.0.3&w=900&q=80?w=900&q=80" alt="Water Heater Replacement" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+</div></div>
+<div class="cta-section"><div class="cta-inner"><div class="cta-label">Get Hot Water Back Today</div>
+<h2 class="cta-title">Need a Water Heater <em>Replaced Fast?</em></h2>
+<p class="cta-sub">Licensed, insured, 1-year labor warranty. Serving Forney and all of North Texas.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<div class="page" id="page-drain-cleaning">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span>Drain Cleaning</span></div>
+<h1>Drain Cleaning</h1><p>Fast, reliable drain cleaning for Forney, Dallas, Collin, Hunt, and Rockwall counties. Contact us today for same-week service or emergency help.</p></div></div>
+<div class="sp-wrap" id="drain-cleaning-wrap"><div class="sp-main">
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?ixlib=rb-4.0.3&w=900&q=80?w=900&q=80" alt="Drain Cleaning Forney TX" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+<h2>Clear Drains. Cleaner Home.</h2>
+<p>Clogged drains slow everything down and can snowball into water damage, foul odors, and health hazards. Plumb ER gets the job done fast with professional-grade tools and respectful service that keeps your home tidy.</p>
+<p>Whether you are battling a single slow drain or a whole-home backup, our licensed plumbers deliver solutions that last longer than store-bought chemicals.</p>
+<h2>Why Forney Homeowners Choose Plumb ER</h2>
+<ul><li>Quick, thorough clearing of stubborn blockages so your drains flow like new</li>
+<li>Preventive cleaning methods that slow future buildup and protect pipes</li>
+<li>Peace of mind knowing licensed technicians handle the work from start to finish</li>
+<li>No-mess service — we protect work areas and leave your home clean</li>
+<li>Honest pricing with clear estimates before the job begins</li></ul>
+<h2>Advanced Drain Cleaning Methods</h2>
+<ul><li>High-pressure water jetting that blasts away grease, mineral scale, and sludge</li>
+<li>Professional drain snaking sized for kitchen, bath, and main sewer lines</li>
+<li>Video camera inspections to verify the root cause and inspect pipe condition</li>
+<li>Eco-friendly solutions that safeguard fixtures, pets, and landscaping</li></ul>
+<h2>What Neighbors Say</h2>
+<blockquote><p>"Jake was very professional and knowledgeable. He arrived on time and quickly fixed my clogged kitchen drain."</p><cite>— Google Review</cite></blockquote>
+<blockquote><p>"Great service! They cleaned my bathroom drains and explained how to avoid future clogs. Friendly and honest."</p><cite>— Google Review</cite></blockquote>
+<h2>What Happens When You Call</h2>
+<div class="steps"><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="step-title">Prompt Scheduling</div><div class="step-desc">Monday through Saturday, plus emergency help when drains back up at night.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.94-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div class="step-title">Clear Communication</div><div class="step-desc">Straightforward explanations about what we find and how we will fix it.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="step-title">Licensed Plumbers</div><div class="step-desc">License M#44950 specialists in residential drain and sewer services.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div class="step-title">1-Year Warranty</div><div class="step-desc">One-year labor warranty on repairs for added confidence.</div></div></div>
+<h2>Signs You Need Professional Drain Cleaning</h2>
+<ul><li>Water lingering in sinks, tubs, or showers after use</li>
+<li>Sewer or musty odors drifting from floor or vanity drains</li>
+<li>Gurgling sounds coming from fixtures or the main line</li>
+<li>Water backing up into tubs, showers, or floor drains</li>
+<li>Multiple fixtures clogging at the same time</li>
+<li>Repeated use of chemical drain cleaners without lasting results</li></ul>
+<h2>Emergency Service When It Cannot Wait</h2>
+<p>Drain blockages rarely stick to business hours. Our emergency team responds quickly to protect your home from overflows and water damage. Call <strong>(214) 538-8008</strong> and we will dispatch a licensed technician to diagnose the issue and restore flow fast.</p>
+<h2>Frequently Asked Questions</h2>
+<div class="faq-stack"><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How do I know if I need professional drain cleaning?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">If you have slow drains, recurring clogs, gurgling sounds, or foul odors from multiple fixtures, it is time to call a professional. Store-bought chemicals often make the problem worse.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How long does a drain cleaning appointment take?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Most standard drain cleanings take 1–2 hours. If a camera inspection or main line service is needed, it may take slightly longer.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Do you offer emergency drain cleaning?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Yes. We offer 24/7 emergency drain cleaning across Forney, Dallas, Collin, Hunt, Kaufman, and Rockwall counties. Call (214) 538-8008 any time.</div></div></div>
+
+</div></div>
+<div class="cta-section"><div class="cta-inner"><div class="cta-label">Get Your Drains Flowing Today</div>
+<h2 class="cta-title">Clogged Drains? <em>We Fix It Fast.</em></h2>
+<p class="cta-sub">Licensed, insured, 1-year labor warranty. Serving Forney and all of North Texas.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<div class="page" id="page-fresh-water">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span>Fresh Water Repipes</span></div>
+<h1>Fresh Water Repipes</h1><p>Get clean, reliable water and leak-free plumbing with full-home repiping services from trusted North Texas specialists. Call (214) 538-8008 for a free estimate or priority emergency service.</p></div></div>
+<div class="sp-wrap" id="fresh-water-wrap"><div class="sp-main">
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&w=900&q=80?w=900&q=80" alt="Fresh Water Repipes Forney TX" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+<h2>Why Homeowners Choose Fresh Water Repiping</h2>
+<p>Old galvanized or polybutylene piping can leave you with rusty water, weak pressure, and constant repairs. Plumb ER replaces outdated lines with modern materials so every tap delivers clean, steady water.</p>
+<div class="hl-grid"><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M12 22s-8-5.333-8-12a8 8 0 0 1 16 0c0 6.667-8 12-8 12z"/><circle cx="12" cy="10" r="3"/></svg></div><div><div class="hl-title">Clean, Clear Water</div><div class="hl-desc">Replace corroded supply lines so every faucet delivers bright, great-tasting water you can trust.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><div class="hl-title">Reliable Pressure</div><div class="hl-desc">Upgraded piping keeps showers hot, laundry running, and fixtures flowing the way they should.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="hl-title">No More Surprise Leaks</div><div class="hl-desc">Stop patching pinholes and drywall damage with a long-term fix that protects finishes and flooring.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="hl-title">Added Home Value</div><div class="hl-desc">Fresh plumbing reassures future buyers and keeps insurance carriers confident in your property.</div></div></div></div>
+<h2>Are These Water Pipe Problems Stressing You Out?</h2>
+<ul><li>Rusty or discolored water showing up at sinks or tubs</li>
+<li>Low water pressure that never quite improves after repairs</li>
+<li>Frequent leaks, patchwork, or burst supply lines</li>
+<li>Banging or whistling noises coming from plumbing runs</li>
+<li>Original plumbing in a home that is 30+ years old</li></ul>
+<h2>How Plumb ER Makes Repiping Easy</h2>
+<p><strong>Free, honest estimates</strong> — We inspect your piping, review replacement options, and share a written quote with zero-pressure guidance.</p>
+<p><strong>Clear communication</strong> — Daily updates keep you in the loop so you know who is onsite, what is happening, and what comes next.</p>
+<p><strong>Expert workmanship</strong> — Licensed technicians install high-quality PEX or copper with clean transitions and code-compliant tie-ins.</p>
+<p><strong>Respect for your home</strong> — We cover floors, protect furnishings, and clean up thoroughly before finishing for the day.</p>
+<p><strong>One-year labor warranty</strong> — Every fresh water repipe includes a full year of labor coverage for peace of mind after we leave.</p>
+<h2>Our Simple Repiping Process</h2>
+<div class="steps"><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="step-title">Inspection &amp; Estimate</div><div class="step-desc">We trace water lines, document issues, and deliver an upfront quote tailored to your layout.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="step-title">Project Planning</div><div class="step-desc">Scheduling built around your family so shower time, school, and work stay on track.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><div class="step-title">Professional Install</div><div class="step-desc">Our crew replaces supply lines efficiently, protecting walls, cabinets, and fixtures.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div class="step-title">Testing &amp; Cleanup</div><div class="step-desc">We pressure-test, flush every tap, and leave spaces tidy before we pack up.</div></div></div>
+<h2>Frequently Asked Questions</h2>
+<div class="faq-stack"><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How long does a whole-home repipe take?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Most whole-home repipes are completed in 1–3 days depending on the size of your home and complexity of the existing system.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Will you need to open my walls?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Some wall access is typically needed, but we plan carefully to minimize the number of access points and keep disruption as low as possible.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">What type of pipe do you use?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">We primarily use PEX (cross-linked polyethylene), which is flexible, durable, freeze-resistant, and the industry standard for residential repiping in Texas.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How do I know if my home needs a repipe?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Common signs include rusty or discolored water, low pressure throughout your home, recurring leaks, and original plumbing in a home over 30 years old. Call us and we will inspect and advise you honestly.</div></div></div>
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1621905251918-e9cc4e35ac77?ixlib=rb-4.0.3&w=900&q=80?w=900&q=80" alt="Fresh Water Repipes" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+</div></div>
+<div class="cta-section"><div class="cta-inner"><div class="cta-label">Ready for Leak-Free Plumbing?</div>
+<h2 class="cta-title">Get <em>Clean, Reliable Water</em> Throughout Your Home</h2>
+<p class="cta-sub">Licensed, insured, 1-year labor warranty. Serving Forney and all of North Texas.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<div class="page" id="page-sewer-camera">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span>Sewer Camera</span></div>
+<h1>Sewer Camera Inspections</h1><p>Stop guessing about hidden sewer problems. Plumb ER uses high-definition cameras to pinpoint issues without digging. Emergency service available 24/7.</p></div></div>
+<div class="sp-wrap" id="sewer-camera-wrap"><div class="sp-main">
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?ixlib=rb-4.0.3&w=900&q=80?w=900&q=80" alt="Sewer Camera Inspections Forney TX" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+<h2>Why Choose a Sewer Camera Inspection?</h2>
+<p>Slow drains, backups, and unexplained odors do not always require digging up your yard. Our sewer camera inspections show the exact problem inside your pipes before any invasive work begins. You see what we see in real time, so decisions are clearer, faster, and backed by proof of what is happening underground.</p>
+<div class="hl-grid"><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div><div><div class="hl-title">Pinpoint Accuracy</div><div class="hl-desc">We locate the exact cause and location of clogs, roots, or broken pipes in real time.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="hl-title">No Unnecessary Digging</div><div class="hl-desc">Our inspections are non-invasive, so lawns, driveways, and landscaping stay intact.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><div class="hl-title">Cost Savings</div><div class="hl-desc">By seeing the problem immediately, you skip guesswork repairs and only pay for what is needed.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="hl-title">Peace of Mind</div><div class="hl-desc">Know the true condition of your sewer line before a home purchase, sale, or renovation.</div></div></div></div>
+<h2>Common Problems We Solve</h2>
+<ul><li>Recurring clogs in sinks, tubs, or toilets</li>
+<li>Slow-draining water that never seems to clear</li>
+<li>Bad odors coming from drains or the yard</li>
+<li>Sewage backups inside the home</li>
+<li>Unexplained wet spots across your lawn</li></ul>
+<h2>How Sewer Camera Inspections Work</h2>
+<div class="steps"><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="step-title">Inspection &amp; Estimate</div><div class="step-desc">We trace sewer drain lines, document issues, and deliver an upfront quote tailored to your layout.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="step-title">Project Planning</div><div class="step-desc">Scheduling is built around your family so shower time, school, and work stay on track.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="step-title">Clear Imaging</div><div class="step-desc">Our high-quality cameras identify leaks, fitting damage, and root incursions clearly.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div class="step-title">Report &amp; Quote</div><div class="step-desc">We provide a comprehensive report of every issue found and a quote to fix.</div></div></div>
+<h2>What We Can Find with a Sewer Camera</h2>
+<ul><li>Blockages from grease, debris, or foreign objects</li>
+<li>Tree root intrusion that has pierced through joints</li>
+<li>Cracked or broken pipes caused by shifting soil or age</li>
+<li>Outdated or problem-prone pipe materials that need replacement</li>
+<li>Lost valuables that were accidentally washed down drains</li></ul>
+<h2>When to Schedule an Inspection</h2>
+<ul><li>Frequent or stubborn clogs that keep returning</li>
+<li>Before purchasing a home or investment property</li>
+<li>Ahead of major renovations that involve plumbing</li>
+<li>After a sewer backup or overflow event</li>
+<li>When unexplained wet spots or odors appear on your property</li>
+<li>For peace of mind about an aging sewer system</li></ul>
+<h2>Frequently Asked Questions</h2>
+<div class="faq-stack"><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How long does a sewer camera inspection take?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Most inspections take 30–60 minutes. We will walk you through the findings on-site and provide a written summary of every issue found.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Do I need to do anything to prepare?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">No special preparation is needed. Just let us know if you have had any recent drain issues so we can focus our inspection accordingly.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">What cannot be detected by a sewer camera?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">While sewer cameras are powerful tools, they cannot detect leaks outside the pipe or hidden inside walls. For most drain and sewer problems, a camera inspection is the smartest first step.</div></div></div>
+
+</div></div>
+<div class="cta-section"><div class="cta-inner"><div class="cta-label">See What's Inside Your Pipes</div>
+<h2 class="cta-title">Stop Guessing. <em>Get Answers Today.</em></h2>
+<p class="cta-sub">Licensed, insured, 1-year labor warranty. Serving Forney and all of North Texas.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<div class="page" id="page-sewer-repipes">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span>Sewer Repipes</span></div>
+<h1>Sewer Repipes</h1><p>Restore your home's plumbing with trusted sewer repipe specialists serving Kaufman, Dallas, Collin, Hunt, and Rockwall counties.</p></div></div>
+<div class="sp-wrap" id="sewer-repipes-wrap"><div class="sp-main">
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?ixlib=rb-4.0.3&w=900&q=80?w=900&q=80" alt="Sewer Repipes Forney TX" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+<h2>Why Homeowners Need Sewer Repipes</h2>
+<p>Sewer pipe issues disrupt your entire household. Slow drains, foul odors, soggy spots, and messy backups are signs the line needs more than another temporary fix. Plumb ER delivers lasting solutions that restore comfort, safety, and property value.</p>
+<div class="hl-grid"><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="hl-title">Peace of Mind</div><div class="hl-desc">We install durable, code-approved piping and fittings so your sewer system holds up for years to come.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><div class="hl-title">Fast, Low-Disruption Work</div><div class="hl-desc">Our crews plan every repipe to protect flooring, landscaping, and daily routines.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.94-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div><div class="hl-title">Clear Communication</div><div class="hl-desc">You stay updated from inspection to final testing with plain-language explanations and photo documentation.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="hl-title">One-Year Labor Warranty</div><div class="hl-desc">Every sewer repipe is backed by a one-year labor warranty for added confidence.</div></div></div></div>
+<h2>Common Sewer Pipe Problems We Fix</h2>
+<ul><li>Recurring clogs or messy backups caused by corroded or collapsed lines</li>
+<li>Sewer odors drifting through drains or around the foundation</li>
+<li>Slow-draining tubs, showers, or sinks even after snaking</li>
+<li>Soggy, sunken, or foul-smelling patches in the yard</li>
+<li>Visible interior damage like stains, mold, or baseboard swelling</li></ul>
+<h2>Our Hassle-Free Sewer Repiping Process</h2>
+<div class="steps"><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="step-title">Inspection &amp; Consultation</div><div class="step-desc">We run a sewer camera through your line, show you real-time footage, and review replacement options.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><div class="step-title">Professional Repiping</div><div class="step-desc">Licensed technicians remove failing sections, install new sewer piping, and protect your property.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div class="step-title">Final Testing &amp; Walkthrough</div><div class="step-desc">We pressure-test and flow-test the system, confirm clean work areas, and deliver maintenance tips.</div></div></div>
+<h2>Frequently Asked Questions</h2>
+<div class="faq-stack"><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How do I know if I need a sewer repipe?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Call us if you are fighting repeated backups, persistent odors, or if your home is over 30 years old with original piping. Our inspection pinpoints whether a repipe is the best long-term fix.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Will you have to dig up my whole yard?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Not necessarily. We look for trenchless options first and only expose sections that truly require replacement.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How long does a sewer repipe take?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Most residential projects wrap up in just a few days depending on access, distances, and the number of tie-ins.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Is there a warranty on the work?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Yes. Every sewer repipe includes a one-year labor warranty along with manufacturer warranties on materials.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Do you offer emergency service?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Absolutely. If you are dealing with an active sewer backup or urgent situation, call (214) 538-8008 any time.</div></div></div>
+
+</div></div>
+<div class="cta-section"><div class="cta-inner"><div class="cta-label">Stop Patching. Start Fixing.</div>
+<h2 class="cta-title">Get a <em>Lasting Sewer Solution</em> Today</h2>
+<p class="cta-sub">Licensed, insured, 1-year labor warranty. Serving Forney and all of North Texas.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<div class="page" id="page-slab-leaks">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span>Slab Leaks</span></div>
+<h1>Slab Leak Detection &amp; Repair</h1><p>Don't let a hidden slab leak destroy your foundation or drain your budget. Plumb ER delivers fast, accurate detection and repair so you can protect your home and restore peace of mind.</p></div></div>
+<div class="sp-wrap" id="slab-leaks-wrap"><div class="sp-main">
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1562516028-3b4aa5f1e6b3?ixlib=rb-4.0.3&w=900&q=80?w=900&q=80" alt="Slab Leak Detection &amp; Repair Forney TX" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+<h2>Protect Your Foundation Before Damage Spreads</h2>
+<p>Slab leaks hide beneath concrete, silently weakening support beams, saturating insulation, and driving water bills sky high. Addressing the leak early keeps your structure solid and saves thousands in avoidable repairs.</p>
+<ul><li>Foundation cracks and structural damage</li>
+<li>Mold and mildew spreading inside walls and floors</li>
+<li>Increased water bills from wasted water</li>
+<li>Damage to flooring, cabinetry, and drywall</li></ul>
+<h2>Why Choose Plumb ER for Slab Leak Repair?</h2>
+<ul><li>Advanced leak detection technology that pinpoints leaks without unnecessary digging or disruption</li>
+<li>Experienced, licensed plumbers who repair slab leaks right the first time</li>
+<li>One-year labor warranty that keeps you protected long after the job is done</li>
+<li>Transparent pricing with honest, upfront estimates and no surprise fees</li>
+<li>Friendly, respectful service that keeps your home clean from start to finish</li>
+<li>Emergency plumbing support when slab leaks cannot wait for business hours</li></ul>
+<h2>Warning Signs You Might Have a Slab Leak</h2>
+<ul><li>Hot or cold spots appearing on floors without explanation</li>
+<li>Unexplained dampness or water pooling near the foundation</li>
+<li>Sudden spikes in water bills that do not match household usage</li>
+<li>Lower water pressure or hissing noises coming from plumbing runs</li>
+<li>New cracks forming in walls, tile, or flooring</li></ul>
+<h2>Our Streamlined Slab Leak Repair Process</h2>
+<div class="steps"><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div><div class="step-title">Inspection &amp; Location</div><div class="step-desc">Electronic leak detection and thermal imaging to pinpoint the exact location without guesswork.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div class="step-title">Review Repair Options</div><div class="step-desc">Spot repair, re-route, or epoxy lining options with upfront pricing before any work begins.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><div class="step-title">Targeted Repair</div><div class="step-desc">Licensed technicians complete the repair with minimal disruption to your home.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="step-title">Testing &amp; Warranty</div><div class="step-desc">Pressure-test the full system and back every repair with our 1-year labor warranty.</div></div></div>
+<blockquote><p>"Plumb ER stepped in on a weekend slab leak, diagnosed the issue on-site, and restored service the same day. Their technicians kept us informed at every step — genuinely five-star service."</p><cite>— Mel Carver</cite></blockquote>
+<h2>Frequently Asked Questions</h2>
+<div class="faq-stack"><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How do I know if I have a slab leak?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">The most common signs are an unexplained rise in your water bill, the sound of water running when all fixtures are off, hot or cold spots on your floor, and new cracks in walls or tile. Call us and we will diagnose it quickly.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Do you have to break up my slab to fix it?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Not always. Depending on the location and type of leak, we may be able to re-route the line through your walls entirely, avoiding slab access. We always choose the least invasive method first.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How quickly can you respond to a slab leak?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">We prioritize slab leaks as urgent service calls. In most cases we can schedule within 24 hours across all counties we serve. Emergency same-day service is also available.</div></div></div>
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?ixlib=rb-4.0.3&w=900&q=80?w=900&q=80" alt="Slab Leak Detection &amp; Repair" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+</div></div>
+<div class="cta-section"><div class="cta-inner"><div class="cta-label">Don't Let a Slab Leak Spread</div>
+<h2 class="cta-title">Fast Detection. <em>Lasting Repair.</em></h2>
+<p class="cta-sub">Licensed, insured, 1-year labor warranty. Serving Forney and all of North Texas.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<div class="page" id="page-standard-repairs">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span>Standard Plumbing Repairs</span></div>
+<h1>Standard Plumbing Repairs</h1><p>Fast, reliable plumbing repairs for Forney and the surrounding Dallas metro. Call (214) 538-8008 for emergency service and repairs covered by a one-year labor warranty.</p></div></div>
+<div class="sp-wrap" id="standard-repairs-wrap"><div class="sp-main">
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1621905251918-e9cc4e35ac77?ixlib=rb-4.0.3&w=900&q=80?w=900&q=80" alt="Standard Plumbing Repairs Forney TX" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+<h2>Fast, Reliable Plumbing Repairs</h2>
+<p>Don't let plumbing problems disrupt your day. Plumb ER delivers fast, friendly, and dependable plumbing repairs you can count on in Forney, TX, and nearby communities. We handle everything from annoying drips to urgent emergencies, and every visit is backed by a one-year labor warranty. Call us today at <strong>(214) 538-8008</strong> for immediate help.</p>
+<div class="hl-grid"><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div><div class="hl-title">Quick Response</div><div class="hl-desc">Our team responds fast and arrives ready to solve your issue right away.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg></div><div><div class="hl-title">Lasting Solutions</div><div class="hl-desc">Repairs built to last and backed by a one-year labor warranty.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div><div class="hl-title">No Surprises</div><div class="hl-desc">Clear estimates and status updates at every stage so you are never left guessing.</div></div></div><div class="hl-card"><div class="hl-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><div class="hl-title">Emergency Service</div><div class="hl-desc">Plumbing emergencies don't follow a schedule. We're here when you need us most.</div></div></div></div>
+<h2>Common Plumbing Problems We Fix</h2>
+<ul><li>Leaky faucets</li><li>Clogged drains</li><li>Water heater issues</li><li>Sewer stoppages</li>
+<li>Running toilets</li><li>Leaking pipes</li><li>Garbage disposal problems</li><li>Slab leaks</li></ul>
+<h2>Benefits of Quickly Fixing Issues</h2>
+<p><strong>Save Money</strong> — Running toilets and hidden leaks waste thousands of gallons of water each year, driving up your utility bills.</p>
+<p><strong>Prevent Damage</strong> — Even a small drip can damage floors, walls, and your home's foundation if it isn't handled quickly.</p>
+<p><strong>Restore Comfort</strong> — Plumbing problems disrupt daily routines. Fast repairs help you get life back to normal sooner.</p>
+<h2>How It Works — Step by Step</h2>
+<div class="steps"><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.94-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div class="step-title">Call Us</div><div class="step-desc">Reach out by phone or online. We'll schedule a convenient time or dispatch emergency service when needed.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div class="step-title">Prompt Arrival</div><div class="step-desc">A licensed plumber arrives on time with everything required to assess the problem.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.94-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><div class="step-title">Clear Communication</div><div class="step-desc">We explain what's happening, review your options, and provide transparent pricing before starting.</div></div><div class="step"><div class="step-icon"><svg viewBox="0 0 24 24" fill="none" stroke="var(--navy)" stroke-width="2" stroke-linecap="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div><div class="step-title">Efficient Repairs</div><div class="step-desc">Most issues are fixed on the spot thanks to our fully stocked service vehicles.</div></div></div>
+<h2>What Homeowners Are Saying</h2>
+<blockquote><p>"Plumb ER was quick, professional, and fixed my leaking pipe the same day I called. I couldn't be happier with the service!"</p><cite>— Google Review</cite></blockquote>
+<blockquote><p>"The plumber arrived on time, explained everything clearly, and had my clogged drain cleared in less than an hour. Will definitely call again."</p><cite>— Google Review</cite></blockquote>
+<h2>Frequently Asked Questions</h2>
+<div class="faq-stack"><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How quickly can Plumb ER schedule a repair?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">We provide set appointment windows with a courtesy call before arrival. In most cases we can schedule within 24 hours. Emergency dispatch is available day or night.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Do you charge a service call fee?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Yes, we charge a flat service fee for the visit which is credited toward the repair cost. This means you always know the cost structure upfront with no hidden charges.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Are all repairs covered by a warranty?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Yes. Every repair is backed by our one-year labor warranty. If the repair fails due to our workmanship within that period, we return and fix it at no additional labor charge.</div></div></div>
+<div class="sp-img"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&w=1200&q=80?w=900&q=80&auto=format&fit=crop" alt="Standard Plumbing Repairs" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+</div></div>
+<div class="cta-section"><div class="cta-inner"><div class="cta-label">Get It Fixed Today</div>
+<h2 class="cta-title">Plumbing Problems? <em>We're Ready.</em></h2>
+<p class="cta-sub">Licensed, insured, 1-year labor warranty. Serving Forney and all of North Texas.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<div class="page" id="page-about">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span>About</span></div>
+<h1>About Plumb ER LLC</h1>
+<p>Trusted residential plumbing expertise for Forney and the surrounding North Texas communities.</p>
+</div></div>
+<div class="sec">
+<img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&w=1200&q=80?w=1200&q=80" alt="Plumb ER LLC" class="about-hero-img reveal" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'">
+<div class="why-split" style="margin-bottom:5rem">
+<div class="reveal">
+  <div class="sec-tag">Our Story</div>
+  <h2 class="sec-title">About Plumb ER LLC</h2>
+  <p style="font-size:.88rem;line-height:1.92;color:var(--ink2);margin-bottom:.95rem">Plumb ER LLC is a licensed residential plumbing company based in Forney, Texas. We serve homeowners throughout Kaufman, Dallas, Collin, Hunt, and Rockwall counties with reliable repairs, courteous technicians, and a one-year labor warranty that protects every service call.</p>
+  <p style="font-size:.88rem;line-height:1.92;color:var(--ink2);margin-bottom:.95rem">Founded in 2017, Plumb ER is led by owner Jake whose 17 years of hands-on experience guide every job. Our office staff keeps homeowners informed at each step, while licensed technicians bring the expertise to resolve the toughest slab leaks, sewer repairs, and repipes.</p>
+  <p style="font-size:.88rem;line-height:1.92;color:var(--ink2)">Our field team is equipped with advanced leak detection technology, line tracing equipment, and sewer cameras to find the source of fresh water or sewer issues quickly — saving you time and preventing unnecessary demolition.</p>
+</div>
+<div class="why-img-col reveal">
+  <div class="why-dot"></div>
+  <div class="why-img-frame" style="height:440px"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&w=800&q=80?w=800&q=80" alt="Owner Jake Plumb ER" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+  <div class="why-badge"><div class="why-badge-n">2017</div><div class="why-badge-l">Founded in Forney</div></div>
+</div>
+</div>
+<div style="background:var(--navy-d);border-radius:18px;overflow:hidden;margin-bottom:5rem">
+<div class="stats-row" style="background:transparent">
+  <div class="stat-item"><div class="stat-n">30<sub>+</sub></div><div class="stat-l">Years Combined Exp.</div></div>
+  <div class="stat-item"><div class="stat-n">5</div><div class="stat-l">Counties Served</div></div>
+  <div class="stat-item"><div class="stat-n">4.9<sub>★</sub></div><div class="stat-l">Google Rating</div></div>
+  <div class="stat-item"><div class="stat-n">1<sub>yr</sub></div><div class="stat-l">Labor Warranty</div></div>
+</div></div>
+<div style="margin-bottom:5rem">
+  <div class="sec-tag">What We Offer</div>
+  <h2 class="sec-title">Residential Plumbing Services</h2>
+  <p class="sec-sub" style="margin-bottom:2.4rem">Plumb ER LLC offers a full range of residential plumbing services. Our field team is equipped with advanced leak detection technology, line tracing equipment, and sewer cameras to find the source of fresh water or sewer issues quickly.</p>
+  <div class="values-grid">
+    <div class="val-card reveal"><div class="val-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div><div class="val-title">Licensed &amp; Insured</div><div class="val-desc">Fully licensed (TSBPE M44950) with over 30 years of combined residential experience across North Texas counties.</div></div>
+    <div class="val-card reveal d1"><div class="val-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div><div class="val-title">Detailed Repair Explanations</div><div class="val-desc">Our technicians take pride in going over each issue and repair with the owner to ensure they are fully informed before any work begins.</div></div>
+    <div class="val-card reveal d2"><div class="val-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/></svg></div><div class="val-title">Owner Involvement</div><div class="val-desc">Owner Jake remains actively involved on every project, from leak detection to complex repipes and replacements.</div></div>
+    <div class="val-card reveal d3"><div class="val-icon"><svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div class="val-title">Competitive Pricing</div><div class="val-desc">Being a smaller company with long-term relationships allows us to offer competitive pricing compared to larger plumbing corporations.</div></div>
+  </div>
+</div>
+<div class="sec-tag">Our Team</div>
+<h2 class="sec-title">Our Company Staff</h2>
+<p class="sec-sub">Founded in 2017, Plumb ER is led by owner Jake whose 17 years of hands-on experience guide every job.</p>
+<div class="staff-card reveal">
+  <div class="staff-av">JK</div>
+  <div><div class="staff-name">Jake</div><div class="staff-role">Owner &amp; Lead Plumber</div>
+  <div class="staff-bio">With 17 years of hands-on residential plumbing experience, Jake personally oversees every project from leak detection and drain cleaning to complex slab leak repairs and full home repipes. He leads with transparency, professionalism, and a commitment to getting the job done right the first time — every time.</div></div>
+</div>
+<div style="margin-top:4rem">
+<div class="why-split">
+<div class="reveal">
+  <div class="sec-tag">Our Clients</div>
+  <h2 class="sec-title">Residential Plumbing Done Right</h2>
+  <p style="font-size:.88rem;line-height:1.92;color:var(--ink2);margin-bottom:.95rem">We primarily serve homeowners who value licensed expertise, transparent communication, and dependable follow-through. Whether it is a leak detection call in Kaufman County or a fresh water repipe in Dallas, our clients choose Plumb ER for responsive scheduling, respectful technicians, and workmanship backed by our warranty.</p>
+  <p style="font-size:.88rem;line-height:1.92;color:var(--ink2);margin-bottom:.95rem">Our homeowners appreciate the straightforward appointment process — we confirm a time window, call before arrival, and communicate clearly about recommended solutions. Transparent pricing is a cornerstone of our service. Our flat service fee is credited toward the repair so you have clarity around budget and scope.</p>
+  <blockquote style="border-left:3px solid var(--red);padding:.9rem 1.15rem;margin-top:1.6rem;background:var(--sky);border-radius:0 10px 10px 0"><p style="font-size:.82rem;line-height:1.8;color:var(--ink2);font-style:italic;margin-bottom:.38rem">"Plumb ER stepped in on a weekend slab leak, diagnosed the issue on-site, and restored service the same day. Their technicians kept us informed at every step — genuinely five-star service."</p><cite style="font-size:.72rem;font-weight:700;color:var(--navy);font-style:normal">— Mel Carver</cite></blockquote>
+</div>
+<div class="why-img-frame reveal" style="height:480px"><img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1621905251189-08b45d6a269e?ixlib=rb-4.0.3&w=1600&q=80?w=800&q=80" alt="Plumb ER licensed plumber at work" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'"></div>
+</div></div>
+<div style="margin-top:4rem">
+  <div class="sec-tag">FAQ</div>
+  <h2 class="sec-title">Frequently Asked Questions</h2>
+  <div style="max-width:740px;margin-top:1.4rem">
+  <div class="faq-stack"><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How quickly can Plumb ER schedule an inspection?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">We provide set appointment windows with a courtesy call before arrival. In most cases, we can schedule residential plumbing diagnostics within 24 hours across Kaufman, Dallas, Collin, Hunt, and Rockwall counties.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">What specialties does the team bring?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Our technicians are trained in advanced leak detection, sewer camera inspections, slab leak repairs, and complete fresh water and sewer repipes. Owner Jake personally oversees all complex jobs.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">Does Plumb ER offer emergency plumbing service?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Yes. Emergency plumbing services are available including weekends and after hours. Call (214) 538-8008 and a licensed plumber will respond quickly.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">What is included in the 1-year labor warranty?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">Every service call is backed by a one-year labor warranty. If any work we performed fails within that period, we return to fix it at no additional labor charge to you.</div></div><div class="faq-item">
+<button class="faq-trigger"><span class="faq-q">How is your pricing structured?</span><span class="faq-chev"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><polyline points="6 9 12 15 18 9"/></svg></span></button>
+<div class="faq-body">We charge a flat service fee for the diagnostic visit, which is credited toward the repair cost. You receive a clear, upfront estimate before any work begins — no hidden fees or surprise charges.</div></div>  </div></div>
+</div>
+</div>
+<div class="cta-section"><div class="cta-inner">
+<div class="cta-label">Work With Us</div>
+<h2 class="cta-title">Ready to Work with a Plumber <em>You Can Trust?</em></h2>
+<p class="cta-sub">Licensed, insured, and backed by a 1-year labor warranty. Serving all of North Texas from Forney.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<div class="page" id="page-contact">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span>Contact</span></div>
+<h1>Contact Plumb ER</h1>
+<p>Reach out for fast plumbing service, detailed estimates, or answers to your questions about working with our licensed team in North Texas.</p>
+</div></div>
+<div class="sec"><div class="contact-split">
+<div class="ci-card reveal">
+  <div class="ci-title">Get in Touch</div>
+  <div class="ci-item"><div class="ci-ic"><svg viewBox="0 0 24 24" width="17" height="17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.21h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.91a16 16 0 0 0 6 6l.94-1.06a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+  <div><div class="ci-label">Call Our Office</div><div class="ci-val">Speak directly with our scheduling team or a licensed plumber for fast answers.<br><a href="tel:2145388008">(214) 538-8008</a></div></div></div>
+  <div class="ci-item"><div class="ci-ic"><svg viewBox="0 0 24 24" width="17" height="17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+  <div><div class="ci-label">Email Project Details</div><div class="ci-val">Send photos, floor plans, or insurance information and receive a same-day response.<br><a href="mailto:office@plumb-er.com">office@plumb-er.com</a></div></div></div>
+  <div class="ci-item"><div class="ci-ic"><svg viewBox="0 0 24 24" width="17" height="17" stroke="white" stroke-width="2" fill="none" stroke-linecap="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+  <div><div class="ci-label">Service Area Headquarters</div><div class="ci-val">Located in Forney and serving Dallas, Collin, Hunt, Kaufman, and Rockwall counties.<br>9346 Homestead Ln, Forney, TX 75126</div></div></div>
+  <div class="ci-label" style="margin-bottom:.72rem;margin-top:.4rem">Office Hours</div>
+  <div class="hours-grid">
+    <div class="hours-item"><div class="hours-day">Monday – Saturday</div><div class="hours-time">8:00 AM – 5:00 PM</div></div>
+    <div class="hours-item"><div class="hours-day">Sunday</div><div class="hours-time">On-call for emergencies</div></div>
+    <div class="hours-item"><div class="hours-day">After Hours</div><div class="hours-time">Emergency dispatch available</div></div>
+    <div class="hours-item"><div class="hours-day">Response Time</div><div class="hours-time">Within 1 business day</div></div>
+  </div>
+  <div class="ci-label" style="margin-top:1.4rem;margin-bottom:.72rem">Service Areas</div>
+  <div class="area-pills">
+    <span class="area-pill">Forney</span><span class="area-pill">Dallas</span><span class="area-pill">Collin County</span>
+    <span class="area-pill">Hunt County</span><span class="area-pill">Kaufman County</span><span class="area-pill">Rockwall County</span>
+  </div>
+  <div class="ci-label" style="margin-top:1.4rem;margin-bottom:.52rem">Why Homeowners Reach Out</div>
+  <ul class="why-reasons">
+    <li>Emergency leaks, burst pipes, or major clogs</li>
+    <li>Slab leak detection and water line reroutes</li>
+    <li>Whole-home repipes or fixture upgrades</li>
+    <li>Sewer camera inspections and drain troubleshooting</li>
+    <li>General questions about warranties or pricing</li>
+  </ul>
+</div>
+<div class="reveal">
+  <div class="form-card">
+    <h2 style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.3rem;color:var(--ink);margin-bottom:.28rem">Request Service or Ask a Question</h2>
+    <p style="font-size:.76rem;color:var(--ink3);margin-bottom:1.4rem">Complete the form and our team will respond within one business day. For immediate help, call the number below.</p>
+    <form id="contactForm" onsubmit="submitForm(event,'contactSuccess')">
+      <div class="form-grid">
+        <div class="ff"><label class="ff-label">Full Name</label><input type="text" placeholder="Your full name" required></div>
+        <div class="ff"><label class="ff-label">Phone Number</label><input type="tel" placeholder="(214) 000-0000" required></div>
+        <div class="ff"><label class="ff-label">Email Address</label><input type="email" placeholder="you@email.com"></div>
+        <div class="ff"><label class="ff-label">City / ZIP</label><input type="text" placeholder="Forney, TX 75126"></div>
+        <div class="ff full"><label class="ff-label">Service Type</label>
+          <select required><option value="">Select an option...</option><option>Standard plumbing repair</option><option>Drain cleaning</option><option>Water heater replacement</option><option>Fresh water repipe</option><option>Sewer repipe</option><option>Slab leak detection</option><option>Sewer camera inspection</option><option>Other / not sure</option></select>
+        </div>
+        <div class="ff full"><label class="ff-label">How Can We Help?</label><textarea placeholder="Describe your issue or question..." style="min-height:100px"></textarea></div>
+      </div>
+      <button type="submit" class="form-submit">Send Message →</button>
+      <div class="form-note">🔒 We never share your info. Prefer to talk now? Call <span onclick="call()" style="color:var(--navy);font-weight:600;cursor:pointer">(214) 538-8008</span></div>
+    </form>
+    <div class="form-success" id="contactSuccess"><div class="fs-icon">✅</div><div class="fs-title">Message Sent!</div><div class="fs-sub">We'll call or email you within one business day. For urgent issues call us directly at (214) 538-8008. Thank you for choosing Plumb ER!</div></div>
+  </div>
+  <div style="margin-top:1.15rem;background:var(--navy-d);border-radius:13px;padding:1.65rem;display:flex;align-items:center;gap:1.15rem">
+    <div style="width:45px;height:45px;background:var(--red);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1.35rem">🚨</div>
+    <div><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:.92rem;color:#fff;margin-bottom:.18rem">Need Emergency Service?</div>
+    <div style="font-size:.75rem;color:rgba(255,255,255,.52);line-height:1.62;margin-bottom:.45rem">Call us day or night for urgent leaks, burst pipes, or sewer backups. A licensed plumber will call you back within minutes.</div>
+    <span onclick="call()" style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.05rem;color:#fff;cursor:pointer">(214) 538-8008</span></div>
+  </div>
+</div>
+</div></div>
+<div class="cta-section" style="padding:4rem 2rem"><div class="cta-inner">
+<div class="cta-label">We're Here to Help</div>
+<h2 class="cta-title">Licensed Plumbers <em>Ready for Your Call</em></h2>
+<p class="cta-sub">Serving Forney, Dallas, Collin, Hunt, Kaufman &amp; Rockwall Counties. Emergency service 24/7.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="email()">✉ office@plumb-er.com</span></div>
+</div></div></div>
+<div class="page" id="page-garland">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span onclick="nav('about')">About</span><span class="breadcrumb-sep">›</span><span>Garland, TX</span></div>
+<h1>Repipe Plumbing in Garland, TX</h1>
+<p>Plumb ER provides licensed residential repiping and plumbing services throughout Garland, TX and surrounding Dallas County communities. Call (214) 538-8008 for same-week scheduling or emergency help.</p>
+</div></div>
+<div class="sec"><div id="garland-content">
+<div class="why-split" style="margin-bottom:4rem">
+<div>
+<div class="sec-tag">Serving Garland, TX</div>
+<h2 class="sec-title">Trusted Repipe Plumbing Services in Garland</h2>
+<p style="font-size:.88rem;line-height:1.9;color:var(--ink2);margin-bottom:.95rem">Plumb ER LLC is a licensed residential plumbing company based in Forney, TX, providing repipe services and general plumbing throughout Garland and all of Dallas County. Our team handles fresh water repipes, sewer repipes, drain cleaning, water heater replacement, slab leak detection, and standard repairs — all backed by our one-year labor warranty.</p>
+<p style="font-size:.88rem;line-height:1.9;color:var(--ink2);margin-bottom:1.65rem">Owner Jake personally oversees every project in Garland, bringing 17 years of hands-on expertise to every job. Whether you need a full repipe or an urgent repair, we offer same-week scheduling and 24/7 emergency service.</p>
+<div style="display:flex;gap:.75rem;flex-wrap:wrap"><span class="btn btn-red" onclick="nav('contact')">Get a Free Quote</span><span class="btn btn-outline" onclick="call()">📞 (214) 538-8008</span></div>
+</div>
+<div style="border-radius:16px;overflow:hidden;height:340px;box-shadow:var(--sh-lg)">
+<img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&w=900&q=80?w=800&q=80" alt="Repipe plumbing Garland TX" style="width:100%;height:100%;object-fit:cover" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'">
+</div></div>
+<div class="sec-tag">Common Challenges</div>
+<h2 class="sec-title">Common Plumbing Issues in Garland Homes</h2>
+<p class="sec-sub" style="margin-bottom:1.65rem">Older homes in Garland and Dallas County often face the same recurring plumbing challenges. Our licensed team is experienced with every one of them.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1.15rem;margin-bottom:3rem">
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">01</div><div class="val-title">Aging Galvanized Pipe</div><div class="val-desc">Many homes built before the 1990s still have original galvanized steel supply lines that corrode from the inside, causing rusty water and reduced pressure.</div></div>
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">02</div><div class="val-title">Polybutylene Pipe Failure</div><div class="val-desc">Polybutylene piping used in homes from the 1970s–1990s is prone to sudden failure. We replace it with modern PEX for lasting reliability.</div></div>
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">03</div><div class="val-title">Slab Leaks</div><div class="val-desc">North Texas clay soil shifts with seasonal moisture changes, stressing underground supply lines until they crack. Early detection prevents foundation damage.</div></div>
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">04</div><div class="val-title">Sewer Line Deterioration</div><div class="val-desc">Older clay or cast iron sewer lines crack, collapse, or suffer root intrusion over time. Camera inspection identifies the problem before it becomes an emergency.</div></div>
+</div>
+<p style="font-size:.8rem;color:var(--ink3);text-align:center;margin-top:2rem">We also serve homeowners in: Mesquite, Rowlett, Sachse, Wylie, Forney<br>Based in Forney, TX — serving all of Kaufman, Dallas, Collin, Hunt &amp; Rockwall Counties</p>
+</div></div>
+<div class="cta-section"><div class="cta-inner">
+<div class="cta-label">Serving Garland, TX</div>
+<h2 class="cta-title">Need Plumbing Help in <em>Garland?</em></h2>
+<p class="cta-sub">Licensed repipe and plumbing services. Same-week scheduling. 1-year labor warranty. Emergency service 24/7.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<div class="page" id="page-plano">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span onclick="nav('about')">About</span><span class="breadcrumb-sep">›</span><span>Plano, TX</span></div>
+<h1>Repipe Plumbing in Plano, TX</h1>
+<p>Plumb ER provides licensed residential repiping and plumbing services throughout Plano, TX and surrounding Collin County communities. Call (214) 538-8008 for same-week scheduling or emergency help.</p>
+</div></div>
+<div class="sec"><div id="plano-content">
+<div class="why-split" style="margin-bottom:4rem">
+<div>
+<div class="sec-tag">Serving Plano, TX</div>
+<h2 class="sec-title">Trusted Repipe Plumbing Services in Plano</h2>
+<p style="font-size:.88rem;line-height:1.9;color:var(--ink2);margin-bottom:.95rem">Plumb ER LLC is a licensed residential plumbing company based in Forney, TX, providing repipe services and general plumbing throughout Plano and all of Collin County. Our team handles fresh water repipes, sewer repipes, drain cleaning, water heater replacement, slab leak detection, and standard repairs — all backed by our one-year labor warranty.</p>
+<p style="font-size:.88rem;line-height:1.9;color:var(--ink2);margin-bottom:1.65rem">Owner Jake personally oversees every project in Plano, bringing 17 years of hands-on expertise to every job. Whether you need a full repipe or an urgent repair, we offer same-week scheduling and 24/7 emergency service.</p>
+<div style="display:flex;gap:.75rem;flex-wrap:wrap"><span class="btn btn-red" onclick="nav('contact')">Get a Free Quote</span><span class="btn btn-outline" onclick="call()">📞 (214) 538-8008</span></div>
+</div>
+<div style="border-radius:16px;overflow:hidden;height:340px;box-shadow:var(--sh-lg)">
+<img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&w=900&q=80?w=800&q=80" alt="Repipe plumbing Plano TX" style="width:100%;height:100%;object-fit:cover" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'">
+</div></div>
+<div class="sec-tag">Common Challenges</div>
+<h2 class="sec-title">Common Plumbing Issues in Plano Homes</h2>
+<p class="sec-sub" style="margin-bottom:1.65rem">Older homes in Plano and Collin County often face the same recurring plumbing challenges. Our licensed team is experienced with every one of them.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1.15rem;margin-bottom:3rem">
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">01</div><div class="val-title">Aging Galvanized Pipe</div><div class="val-desc">Many homes built before the 1990s still have original galvanized steel supply lines that corrode from the inside, causing rusty water and reduced pressure.</div></div>
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">02</div><div class="val-title">Polybutylene Pipe Failure</div><div class="val-desc">Polybutylene piping used in homes from the 1970s–1990s is prone to sudden failure. We replace it with modern PEX for lasting reliability.</div></div>
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">03</div><div class="val-title">Slab Leaks</div><div class="val-desc">North Texas clay soil shifts with seasonal moisture changes, stressing underground supply lines until they crack. Early detection prevents foundation damage.</div></div>
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">04</div><div class="val-title">Sewer Line Deterioration</div><div class="val-desc">Older clay or cast iron sewer lines crack, collapse, or suffer root intrusion over time. Camera inspection identifies the problem before it becomes an emergency.</div></div>
+</div>
+<p style="font-size:.8rem;color:var(--ink3);text-align:center;margin-top:2rem">We also serve homeowners in: Allen, McKinney, Richardson, Frisco, Garland<br>Based in Forney, TX — serving all of Kaufman, Dallas, Collin, Hunt &amp; Rockwall Counties</p>
+</div></div>
+<div class="cta-section"><div class="cta-inner">
+<div class="cta-label">Serving Plano, TX</div>
+<h2 class="cta-title">Need Plumbing Help in <em>Plano?</em></h2>
+<p class="cta-sub">Licensed repipe and plumbing services. Same-week scheduling. 1-year labor warranty. Emergency service 24/7.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<div class="page" id="page-richardson">
+<div class="page-hero"><div class="page-hero-inner">
+<div class="breadcrumb"><span onclick="nav('home')">Home</span><span class="breadcrumb-sep">›</span><span onclick="nav('about')">About</span><span class="breadcrumb-sep">›</span><span>Richardson, TX</span></div>
+<h1>Repipe Plumbing in Richardson, TX</h1>
+<p>Plumb ER provides licensed residential repiping and plumbing services throughout Richardson, TX and surrounding Collin County communities. Call (214) 538-8008 for same-week scheduling or emergency help.</p>
+</div></div>
+<div class="sec"><div id="richardson-content">
+<div class="why-split" style="margin-bottom:4rem">
+<div>
+<div class="sec-tag">Serving Richardson, TX</div>
+<h2 class="sec-title">Trusted Repipe Plumbing Services in Richardson</h2>
+<p style="font-size:.88rem;line-height:1.9;color:var(--ink2);margin-bottom:.95rem">Plumb ER LLC is a licensed residential plumbing company based in Forney, TX, providing repipe services and general plumbing throughout Richardson and all of Collin County. Our team handles fresh water repipes, sewer repipes, drain cleaning, water heater replacement, slab leak detection, and standard repairs — all backed by our one-year labor warranty.</p>
+<p style="font-size:.88rem;line-height:1.9;color:var(--ink2);margin-bottom:1.65rem">Owner Jake personally oversees every project in Richardson, bringing 17 years of hands-on expertise to every job. Whether you need a full repipe or an urgent repair, we offer same-week scheduling and 24/7 emergency service.</p>
+<div style="display:flex;gap:.75rem;flex-wrap:wrap"><span class="btn btn-red" onclick="nav('contact')">Get a Free Quote</span><span class="btn btn-outline" onclick="call()">📞 (214) 538-8008</span></div>
+</div>
+<div style="border-radius:16px;overflow:hidden;height:340px;box-shadow:var(--sh-lg)">
+<img loading="lazy" referrerpolicy="no-referrer" crossorigin="anonymous" src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?ixlib=rb-4.0.3&w=900&q=80?w=800&q=80" alt="Repipe plumbing Richardson TX" style="width:100%;height:100%;object-fit:cover" onerror="this.style.background='linear-gradient(135deg,#1a3c6e,#0f2444)';this.style.minHeight='200px';this.style.display='block'">
+</div></div>
+<div class="sec-tag">Common Challenges</div>
+<h2 class="sec-title">Common Plumbing Issues in Richardson Homes</h2>
+<p class="sec-sub" style="margin-bottom:1.65rem">Older homes in Richardson and Collin County often face the same recurring plumbing challenges. Our licensed team is experienced with every one of them.</p>
+<div style="display:grid;grid-template-columns:1fr 1fr;gap:1.15rem;margin-bottom:3rem">
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">01</div><div class="val-title">Aging Galvanized Pipe</div><div class="val-desc">Many homes built before the 1990s still have original galvanized steel supply lines that corrode from the inside, causing rusty water and reduced pressure.</div></div>
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">02</div><div class="val-title">Polybutylene Pipe Failure</div><div class="val-desc">Polybutylene piping used in homes from the 1970s–1990s is prone to sudden failure. We replace it with modern PEX for lasting reliability.</div></div>
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">03</div><div class="val-title">Slab Leaks</div><div class="val-desc">North Texas clay soil shifts with seasonal moisture changes, stressing underground supply lines until they crack. Early detection prevents foundation damage.</div></div>
+<div class="val-card"><div style="font-family:'Oswald',sans-serif;font-weight:800;font-size:1.65rem;color:var(--sky2);margin-bottom:.45rem">04</div><div class="val-title">Sewer Line Deterioration</div><div class="val-desc">Older clay or cast iron sewer lines crack, collapse, or suffer root intrusion over time. Camera inspection identifies the problem before it becomes an emergency.</div></div>
+</div>
+<p style="font-size:.8rem;color:var(--ink3);text-align:center;margin-top:2rem">We also serve homeowners in: Plano, Garland, Allen, Wylie, Murphy<br>Based in Forney, TX — serving all of Kaufman, Dallas, Collin, Hunt &amp; Rockwall Counties</p>
+</div></div>
+<div class="cta-section"><div class="cta-inner">
+<div class="cta-label">Serving Richardson, TX</div>
+<h2 class="cta-title">Need Plumbing Help in <em>Richardson?</em></h2>
+<p class="cta-sub">Licensed repipe and plumbing services. Same-week scheduling. 1-year labor warranty. Emergency service 24/7.</p>
+<div class="cta-btns"><span class="btn btn-red" onclick="call()">📞 (214) 538-8008</span><span class="btn btn-ghost" onclick="nav('contact')">Get a Free Quote</span></div>
+</div></div></div>
+<footer>
+  <div class="ft-top">
+    <div>
+      <div class="ft-brand-name">Plumb<span>ER</span> LLC</div>
+      <p class="ft-desc">Your local, family-owned plumbing experts in Forney, Texas. Licensed, insured, and committed to high-quality, reliable, and affordable residential plumbing solutions.</p>
+      <div class="ft-lic">🏆 TSBPE License #M44950</div>
+    </div>
+    <div>
+      <div class="ft-col-title">Services</div>
+      <ul class="ft-links">
+        <li><span onclick="nav('water-heater')">Water Heater Replacement</span></li>
+        <li><span onclick="nav('drain-cleaning')">Drain Cleaning</span></li>
+        <li><span onclick="nav('fresh-water')">Fresh Water Repipes</span></li>
+        <li><span onclick="nav('sewer-camera')">Sewer Camera Inspections</span></li>
+        <li><span onclick="nav('sewer-repipes')">Sewer Repipes</span></li>
+        <li><span onclick="nav('slab-leaks')">Slab Leak Detection</span></li>
+        <li><span onclick="nav('standard-repairs')">Standard Plumbing Repairs</span></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-col-title">Company</div>
+      <ul class="ft-links">
+        <li><span onclick="nav('about')">About Us</span></li>
+        <li><span onclick="nav('contact')">Contact &amp; Get a Quote</span></li>
+        <li><span onclick="nav('garland')">Plumbing in Garland, TX</span></li>
+        <li><span onclick="nav('plano')">Plumbing in Plano, TX</span></li>
+        <li><span onclick="nav('richardson')">Plumbing in Richardson, TX</span></li>
+        <li><a href="https://www.google.com/maps/place/Plumb+ER+LLC" target="_blank" style="font-size:.76rem;color:rgba(255,255,255,.4)">Google Reviews ↗</a></li>
+      </ul>
+    </div>
+    <div>
+      <div class="ft-col-title">Contact Us</div>
+      <div class="ft-ci"><div class="ft-ci-l">Phone</div><div class="ft-ci-v"><a href="tel:2145388008">(214) 538-8008</a></div></div>
+      <div class="ft-ci"><div class="ft-ci-l">Email</div><div class="ft-ci-v"><a href="mailto:office@plumb-er.com">office@plumb-er.com</a></div></div>
+      <div class="ft-ci"><div class="ft-ci-l">Address</div><div class="ft-ci-v">9346 Homestead Ln<br>Forney, TX 75126</div></div>
+      <div class="ft-ci"><div class="ft-ci-l">Hours</div><div class="ft-ci-v">Mon–Sat: 8AM–5PM<br>Sun: Emergency Only</div></div>
+    </div>
+  </div>
+  <div class="ft-bottom">
+    <p>© 2025 Plumb ER LLC. All Rights Reserved. TSBPE #: M44950.</p>
+    <div class="ft-bot-links"><span>Privacy Policy</span><span>Terms &amp; Conditions</span></div>
+  </div>
+</footer>
+<div class="float-call" id="floatCall" onclick="call()"><span class="fp"></span>Call Now</div>
+<script>
+const PAGES = ['home','water-heater','drain-cleaning','fresh-water','sewer-camera','sewer-repipes','slab-leaks','standard-repairs','about','contact','garland','plano','richardson'];
+const SVC_PAGES = ['water-heater','drain-cleaning','fresh-water','sewer-camera','sewer-repipes','slab-leaks','standard-repairs'];
+
+function nav(p){
+  PAGES.forEach(id=>{const el=document.getElementById('page-'+id);if(el)el.classList.remove('active');});
+  const t=document.getElementById('page-'+p);
+  if(t)t.classList.add('active');
+  closeMob();
+  window.scrollTo({top:0,behavior:'instant'});
+  document.querySelectorAll('.nav-links>li>a').forEach(a=>a.classList.remove('active'));
+  if(p==='home') document.getElementById('nav-home')?.classList.add('active');
+  if(SVC_PAGES.includes(p)) injectSidebars();
+  setTimeout(observeReveals,80);
+}
+
+function injectSidebars(){
+  const tpl=document.getElementById('sidebarTpl');
+  if(!tpl) return;
+  document.querySelectorAll('.sp-wrap').forEach(wrap=>{
+    if(!wrap.querySelector('.sp-sidebar')){
+      wrap.appendChild(tpl.content.cloneNode(true));
+    }
+  });
+}
+
+const mobOv=document.getElementById('mobOv');
+const mobPanel=document.getElementById('mobPanel');
+function openMob(){mobOv.classList.add('open');mobPanel.classList.add('open');document.body.style.overflow='hidden';}
+function closeMob(){mobOv.classList.remove('open');mobPanel.classList.remove('open');document.body.style.overflow='';}
+document.getElementById('burger').addEventListener('click',openMob);
+document.getElementById('mobX').addEventListener('click',closeMob);
+mobOv.addEventListener('click',closeMob);
+
+function observeReveals(){
+  const obs=new IntersectionObserver(entries=>{
+    entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('visible');});
+  },{threshold:0.07});
+  document.querySelectorAll('.reveal:not(.visible)').forEach(el=>obs.observe(el));
+}
+observeReveals();
+
+document.addEventListener('click',e=>{
+  const trigger=e.target.closest('.faq-trigger');
+  if(!trigger)return;
+  const item=trigger.closest('.faq-item');
+  const wasOpen=item.classList.contains('open');
+  item.closest('.faq-stack')?.querySelectorAll('.faq-item.open').forEach(i=>i.classList.remove('open'));
+  if(!wasOpen)item.classList.add('open');
+});
+
+function submitForm(e,successId){
+  e.preventDefault();
+  e.target.style.display='none';
+  document.getElementById(successId).style.display='block';
+}
+
+function call(){window.location.href='tel:2145388008';}
+function email(){window.location.href='mailto:office@plumb-er.com';}
+
+if(window.innerWidth>900)document.getElementById('floatCall').style.display='none';
+injectSidebars();
+</script></body></html>
